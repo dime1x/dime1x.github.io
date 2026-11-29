@@ -389,7 +389,7 @@
 
                 pageItems.forEach((item, index) => {
                     const card = document.createElement('article');
-                    card.className = 'bg-white border border-borderSubtle rounded-2xl w-full max-w-[760px] h-[190px] sm:h-[220px] mx-auto overflow-hidden shadow-sm transition-all hover:shadow-md';
+                    card.className = 'bg-white border border-borderSubtle rounded-2xl w-full max-w-[760px] h-[230px] sm:h-[250px] mx-auto overflow-hidden shadow-sm transition-all hover:shadow-md';
 
                     const imageHtml = item.image ? `
                         <div class="w-[38%] sm:w-[220px] h-full shrink-0 self-stretch bg-gray-100 overflow-hidden relative">
@@ -410,7 +410,7 @@
                                 <a href="${esc(item.url)}" target="_blank" rel="noopener noreferrer" class="text-blue-600 font-normal hover:underline">${esc(item.title)}</a>
                             </h3>
 
-                            <p class="text-xs sm:text-sm text-textMuted line-clamp-4 leading-relaxed">${esc(item.description)}</p>
+                            <p class="text-xs sm:text-sm text-textMuted line-clamp-4 leading-relaxed shrink-0">${esc(item.description)}</p>
 
                             <div class="mt-auto pt-1 flex items-center gap-1.5 text-[11px] sm:text-xs font-bold text-lime-700" title="Website richness score">
                                 <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
