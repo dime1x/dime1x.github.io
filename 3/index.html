@@ -219,13 +219,18 @@
         const shardCache = new Map();
         let renderSequence = 0;
 
-        // 网站按丰富度分数从高到低排列；分数相同时保持稳定的原始顺序。
+        // 88分及以上的网站优先排列；其余网站按丰富度分数降序排列。
         let sortedWebsitesCache = null;
 
         function sortByRichness(items) {
-            return [...items].sort((a, b) =>
+            const sorted = [...items].sort((a, b) =>
                 (b.richness_score || 0) - (a.richness_score || 0)
             );
+
+            const topTier = sorted.filter(item => item.richness_score >= 88);
+            const remaining = sorted.filter(item => item.richness_score < 88);
+
+            return topTier.concat(remaining);
         }
 
         const imageObserver = ('IntersectionObserver' in window)
@@ -393,16 +398,17 @@
                             <div class="flex items-center min-w-0">
                                 <span class="text-xs font-semibold text-textMuted truncate">${esc(item.input || item.url)}</span>
                             </div>
-                            <div class="flex items-start justify-between gap-2 min-w-0">
-                                <h3 class="text-base sm:text-xl font-normal text-blue-600 leading-snug line-clamp-2 min-w-0">
-                                    <a href="${esc(item.url)}" target="_blank" rel="noopener noreferrer" class="text-blue-600 font-normal hover:underline">${esc(item.title)}</a>
-                                </h3>
-                                <span class="shrink-0 inline-flex items-center gap-1 rounded-full bg-lime-100 text-lime-800 px-2.5 py-1 text-[10px] sm:text-xs font-bold" title="Website richness score">
-                                    <i data-lucide="sparkles" class="w-3 h-3"></i>
-                                    ${item.richness_score}/100
-                                </span>
+
+                            <h3 class="text-base sm:text-xl font-normal text-blue-600 leading-snug line-clamp-2 min-w-0">
+                                <a href="${esc(item.url)}" target="_blank" rel="noopener noreferrer" class="text-blue-600 font-normal hover:underline">${esc(item.title)}</a>
+                            </h3>
+
+                            <p class="text-xs sm:text-sm text-textMuted line-clamp-3 leading-relaxed">${esc(item.description)}</p>
+
+                            <div class="mt-auto pt-1 flex items-center gap-1.5 text-[11px] sm:text-xs font-bold text-lime-700" title="Website richness score">
+                                <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+                                <span>Richness ${item.richness_score}/100</span>
                             </div>
-                            <p class="text-xs sm:text-sm text-textMuted line-clamp-4 leading-relaxed">${esc(item.description)}</p>
                         </div>
                     `;
 
