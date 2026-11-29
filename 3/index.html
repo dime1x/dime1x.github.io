@@ -64,6 +64,13 @@
             overflow: hidden;
         }
 
+        .line-clamp-4 {
+            display: -webkit-box;
+            -webkit-line-clamp: 4;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+
         .card-thumb-height {
             height: 520px;
         }
@@ -403,7 +410,7 @@
                                 <a href="${esc(item.url)}" target="_blank" rel="noopener noreferrer" class="text-blue-600 font-normal hover:underline">${esc(item.title)}</a>
                             </h3>
 
-                            <p class="text-xs sm:text-sm text-textMuted line-clamp-3 leading-relaxed">${esc(item.description)}</p>
+                            <p class="text-xs sm:text-sm text-textMuted line-clamp-4 leading-relaxed">${esc(item.description)}</p>
 
                             <div class="mt-auto pt-1 flex items-center gap-1.5 text-[11px] sm:text-xs font-bold text-lime-700" title="Website richness score">
                                 <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
