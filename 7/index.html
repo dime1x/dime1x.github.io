@@ -226,18 +226,33 @@
         const shardCache = new Map();
         let renderSequence = 0;
 
-        // 88分及以上的网站优先排列；其余网站按丰富度分数降序排列。
+        // 87分及以上优先显示，75-86分紧随其后；两个分数区间分别随机打乱。
+        // 随机排序只在本次页面加载时执行一次，翻页和搜索时顺序保持稳定。
         let sortedWebsitesCache = null;
 
+        function shuffleItems(items) {
+            const shuffled = [...items];
+            for (let i = shuffled.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+            }
+            return shuffled;
+        }
+
         function sortByRichness(items) {
-            const sorted = [...items].sort((a, b) =>
-                (b.richness_score || 0) - (a.richness_score || 0)
+            const highTier = items.filter(item => item.richness_score >= 87);
+            const middleTier = items.filter(item =>
+                item.richness_score >= 75 && item.richness_score < 87
             );
+            const lowTier = items
+                .filter(item => item.richness_score < 75)
+                .sort((a, b) => b.richness_score - a.richness_score);
 
-            const topTier = sorted.filter(item => item.richness_score >= 88);
-            const remaining = sorted.filter(item => item.richness_score < 88);
-
-            return topTier.concat(remaining);
+            return [
+                ...shuffleItems(highTier),
+                ...shuffleItems(middleTier),
+                ...lowTier
+            ];
         }
 
         const imageObserver = ('IntersectionObserver' in window)
