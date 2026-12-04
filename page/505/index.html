@@ -1,0 +1,1963 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+
+<meta charset="utf-8">
+
+<meta name="viewport"
+      content="width=device-width, initial-scale=1">
+
+<title>Explore Websites – Deople | Page 505</title>
+
+<meta name="description"
+      content="Discover 80 websites on Deople. Explore useful websites, tools and online resources.">
+
+<link rel="canonical"
+      href="https://deople.ai/page/505/">
+
+<meta name="robots"
+      content="index,follow">
+
+<!-- Homepage Favicon -->
+<link rel="icon"
+      type="image/svg+xml"
+      href="/favicon.svg">
+
+<!-- Google AdSense -->
+<script async
+src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7043421450416431"
+crossorigin="anonymous"></script>
+
+<!-- Google Analytics -->
+<script async
+src="https://www.googletagmanager.com/gtag/js?id=G-384RKFQQZQ"></script>
+
+<script>
+window.dataLayer = window.dataLayer || [];
+
+function gtag() {
+    dataLayer.push(arguments);
+}
+
+gtag('js', new Date());
+gtag('config', 'G-384RKFQQZQ');
+</script>
+
+<style>
+
+:root {
+    color-scheme: dark;
+    --bg: #090d16;
+    --panel: #111827;
+    --muted: #9ca3af;
+    --line: #263244;
+    --text: #f3f4f6;
+    --blue: #3685ff;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 15px/1.55 Inter, ui-sans-serif,
+         system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.wrap {
+    width: min(1180px, calc(100% - 32px));
+    margin: auto;
+}
+
+header {
+    border-bottom: 1px solid var(--line);
+    background: #0b1220;
+}
+
+.top {
+    height: 68px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: -1.2px;
+}
+
+.logo b {
+    color: var(--blue);
+}
+
+.top small {
+    color: var(--muted);
+}
+
+main {
+    padding: 34px 0 60px;
+}
+
+.intro {
+    margin-bottom: 24px;
+}
+
+h1 {
+    font-size: clamp(26px, 4vw, 38px);
+    line-height: 1.15;
+    margin: 0 0 8px;
+    letter-spacing: -1px;
+}
+
+.intro p {
+    color: var(--muted);
+    margin: 0;
+}
+
+.tools {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    margin: 22px 0;
+}
+
+input {
+    width: 100%;
+    max-width: 440px;
+    background: #111827;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 12px 14px;
+    color: white;
+    font: inherit;
+    outline: none;
+}
+
+input:focus {
+    border-color: var(--blue);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.site-card {
+    min-width: 0;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 13px;
+    overflow: hidden;
+    transition: transform .16s, border-color .16s;
+}
+
+.site-card:hover {
+    transform: translateY(-3px);
+    border-color: #477fc9;
+}
+
+.preview {
+    height: 170px;
+    background: #0b1220;
+    overflow: hidden;
+}
+
+.thumb {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.placeholder {
+    display: grid;
+    place-items: center;
+    color: #64748b;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.card-body {
+    padding: 13px 14px 15px;
+}
+
+h2 {
+    font-size: 15px;
+    line-height: 1.35;
+    margin: 0 0 7px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.card-body p {
+    font-size: 13px;
+    color: var(--muted);
+    height: 40px;
+    overflow: hidden;
+    margin: 0 0 10px;
+}
+
+.domain {
+    font-size: 12px;
+    color: #75aaff;
+    overflow-wrap: anywhere;
+}
+
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 34px 0;
+}
+
+.pagination a,
+.pagination span {
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 8px 12px;
+    color: #cbd5e1;
+}
+
+.pagination .current {
+    background: var(--blue);
+    border-color: var(--blue);
+    color: white;
+}
+
+footer {
+    border-top: 1px solid var(--line);
+    padding: 24px 0;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+@media(max-width:900px) {
+
+    .grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+}
+
+@media(max-width:650px) {
+
+    .grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .preview {
+        height: 125px;
+    }
+
+    .card-body {
+        padding: 10px;
+    }
+
+    .card-body p {
+        font-size: 12px;
+    }
+
+}
+
+@media(max-width:380px) {
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .preview {
+        height: 180px;
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <div class="wrap top">
+        <a class="logo" href="/">Ð<b>eople</b></a>
+        <small>Website discovery</small>
+    </div>
+</header>
+
+<main class="wrap">
+
+    <section class="intro">
+        <h1>Explore websites</h1>
+        <p>
+            Discover useful websites, tools and resources
+            from around the web.
+        </p>
+    </section>
+
+    <div class="tools">
+        <input
+            id="search"
+            type="search"
+            placeholder="Search websites on this page…"
+            aria-label="Search websites on this page">
+    </div>
+
+    <section class="grid" id="site-grid">
+        
+    <article class="site-card">
+      <a class="site-link"
+         href="https://www.greatworldinfotechpvtltd.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/www.greatworldinfotechpvtltd.com_240.jpg" alt="GWIT - Great World Infotech Pvt Ltd | Best IT Solutions Company in Bangalore | App &amp; Web Development" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>GWIT - Great World Infotech Pvt Ltd | Best IT Solutions Company in Bangalore | App &amp; Web Development</h2>
+          <p>GWIT (Great World Infotech Private Limited) is a leading tech-based IT solutions company in Bangalore. We offer Application Development, Web Development, Cryptocurrency Development, Blockchain Solutions, Smart Contracts, and IT Consultancy services. Innovate. Connect. Future.</p>
+          <span class="domain">greatworldinfotechpvtltd.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://emergencydentistkitchener.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/emergencydentistkitchener.com_240.jpg" alt="EMERGENCY DENTIST Kitchener | Walk-in Emergency Dentistry | Same-day appointment" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>EMERGENCY DENTIST Kitchener | Walk-in Emergency Dentistry | Same-day appointment</h2>
+          <p>Emergency Dentistry services in Kitchener, Ontario. We offer emergency walk-ins and same day appointments.</p>
+          <span class="domain">emergencydentistkitchener.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://broedler.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/broedler.com_240.jpg" alt="Brödler GmbH - Ideen für Morgen" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Brödler GmbH - Ideen für Morgen</h2>
+          <p>Innovation und Technik, Engineering und Dienstleistung</p>
+          <span class="domain">broedler.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://depilaar.nl"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/depilaar.nl_240.jpg" alt="Dovendi - Domain for sale" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Dovendi - Domain for sale</h2>
+          <p>This domain is available for sale. Check out price, information and more on Dovendi.com</p>
+          <span class="domain">depilaar.nl</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://finassist.app"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/finassist.app_240.jpg" alt="finassist - Сімейний бюджет" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>finassist - Сімейний бюджет</h2>
+          <p>Простий та зручний додаток для ведення сімейного бюджету. Відслідковуйте витрати разом з родиною.</p>
+          <span class="domain">finassist.app</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://www.ozzo.lu"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/www.ozzo.lu_240.jpg" alt="OZZO Luxembourg | Niche Wines and Spirits" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>OZZO Luxembourg | Niche Wines and Spirits</h2>
+          <p>In Luxembourg, quality isn’t about how much we produce. We focus on niche wines and spirits from artisanal winemakers and distilleries.</p>
+          <span class="domain">ozzo.lu</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://kirei-lash-demo.pages.dev"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/kirei-lash-demo.pages.dev_240.jpg" alt="KIREI Products | Professional Lash Essentials" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>KIREI Products | Professional Lash Essentials</h2>
+          <p>Professional lash products and practical guidance for lash artists.</p>
+          <span class="domain">kirei-lash-demo.pages.dev</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://agentsmeetfirst.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/agentsmeetfirst.com.jpg" alt="AgentsMeetFirst：去中心化的开发社交网络" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>AgentsMeetFirst：去中心化的开发社交网络</h2>
+          <p>加好友之前，让你们的 Agent 先替你们看一遍对方的名片，告诉你值不值得认识。不用注册，聊天端到端加密。</p>
+          <span class="domain">agentsmeetfirst.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://meridastar.co"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/meridastar.co_240.jpg" alt="Premium Turbans &amp; Matching Tie Sets | Meri Dastar India &amp; USA" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Premium Turbans &amp; Matching Tie Sets | Meri Dastar India &amp; USA</h2>
+          <p>Explore Luxury Turbans and Tie sets by Meri Dastar an international Sikh store - 100+ colors in Full &amp; Rubia Voile paggs for perfect outfit coordination.</p>
+          <span class="domain">meridastar.co</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://vrtg.de"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/vrtg.de.jpg" alt="Verein für Regional- und Technikgeschichte e.V. Hermsdorf in Thüringen" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Verein für Regional- und Technikgeschichte e.V. Hermsdorf in Thüringen</h2>
+          <p>Hescho, Keramische Werke Hermsdorf, KWH, Tridelta, Industrie Porzellan, Technikgeschichte, Regionalgeschichte, VRTG, Thüringen</p>
+          <span class="domain">vrtg.de</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://ithara.it"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/ithara.it_240.jpg" alt="ITHARA — Le Terre Perdute | MUD Fantasy Testuale" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>ITHARA — Le Terre Perdute | MUD Fantasy Testuale</h2>
+          <p>Ithara — Le Terre Perdute. MUD fantasy testuale multiplayer gratuito, ambientazione fantasy italiana. Cinque stirpi, magia spezzata, un mondo da ricostruire. Gioca subito dal browser.</p>
+          <span class="domain">ithara.it</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://mygetaway.in"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/mygetaway.in.jpg" alt="MY GETAWAY — Curated Travel" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>MY GETAWAY — Curated Travel</h2>
+          <p>Domestic and international tour packages, honeymoons, family vacations and corporate travel — curated by MY GETAWAY.</p>
+          <span class="domain">mygetaway.in</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://tj-bogao.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/tj-bogao.com.jpg" alt="天津博高企业管理服务有限公司" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>天津博高企业管理服务有限公司</h2>
+          <p>天津博高企业管理服务有限公司主营企业管理服务，业务涵盖商务信息咨询、企业登记代理、代办手续等配套服务，团队熟悉相关办理流程与材料要求，服务响应及时、环节跟进到位，收费项目公开透明，为天津本地企业提供务实高效的配套支持，欢迎来电咨询。</p>
+          <span class="domain">tj-bogao.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://faholoapp.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/faholoapp.com_240.jpg" alt="FaHoLo Bible" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>FaHoLo Bible</h2>
+          <p>Free Bible Online and Safe Messenger for Christians. Many Languages and Bible Translation available for free.</p>
+          <span class="domain">faholoapp.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://lomadesal.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/lomadesal.com.jpg" alt="Loma de Sal | Argentina | Loma de Sal" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Loma de Sal | Argentina | Loma de Sal</h2>
+          <p>Sandalias, zapatillas, zapatos, bolsas y accesorios para todos los días. Envío gratis y 30 días para cambiar el talle.</p>
+          <span class="domain">lomadesal.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://kuasai-kemenangan-gasken88.pages.dev"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/kuasai-kemenangan-gasken88.pages.dev.jpg" alt="GASKEN88 - GASKEN 88 | Langkah Cerdas Berburu Petir Merah Zeus" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>GASKEN88 - GASKEN 88 | Langkah Cerdas Berburu Petir Merah Zeus</h2>
+          <p>GASKEN88 Menghadirkan langkah cerdas berburu petir merah zeus lewat kompetisi seru penuh strategi tingkat tinggi yang menguji ketajaman analisa pemain andal.</p>
+          <span class="domain">kuasai-kemenangan-gasken88.pages.dev</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://kittens-c2x.pages.dev"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/kittens-c2x.pages.dev.jpg" alt="BCAA – Because Cats Are Awesome" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>BCAA – Because Cats Are Awesome</h2>
+          <p>BCAA – Because Cats Are Awesome</p>
+          <span class="domain">kittens-c2x.pages.dev</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://putaoyachaojlsaijfenbang.com.cn"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/putaoyachaojlsaijfenbang.com.cn.jpg" alt="葡萄牙超级联赛积分榜 2025赛季 | 葡超排名&amp;赛程数据" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>葡萄牙超级联赛积分榜 2025赛季 | 葡超排名&amp;赛程数据</h2>
+          <p>提供最新葡萄牙超级联赛积分榜、主场客场数据、夺冠形势及升降级分析。深度解析葡超三强争霸格局，球迷互动问答。</p>
+          <span class="domain">putaoyachaojlsaijfenbang.com.cn</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://www.clickrecorderstudio.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/www.clickrecorderstudio.com_240.jpg" alt="Click Recorder Studio | No-code Windows automation" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Click Recorder Studio | No-code Windows automation</h2>
+          <p>Click Recorder Studio records, reviews, and replays repetitive Windows workflows without coding.</p>
+          <span class="domain">clickrecorderstudio.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://womoland.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/womoland.com.jpg" alt="Home" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Home</h2>
+          <p>Das Womoland Nordstrand ist ein ruhig gelegener, ganzjährig geöffneter Wohnmobilstellplatz auf der Halbinsel Nordstrand in Schleswig-Holstein. Die Anlage auf einem ehemaligen Bauernhof aus den 1920er Jahren wird für ihre familiäre Atmosphäre und die Lage direkt am Nationalpark Wattenmeer geschätzt.</p>
+          <span class="domain">womoland.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://koala18-gaming.pages.dev"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/koala18-gaming.pages.dev.jpg" alt="KOALA18 Membuktikan Bahwa Sederhana Bisa Terlihat Mewah" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>KOALA18 Membuktikan Bahwa Sederhana Bisa Terlihat Mewah</h2>
+          <p>KOALA18 mengutamakan fungsi melalui navigasi ringkas, tampilan elegan, dan kinerja konsisten sehingga penggunaan tetap mudah tanpa terasa biasa.</p>
+          <span class="domain">koala18-gaming.pages.dev</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://triphorizon.be"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/triphorizon.be.jpg" alt="Voyage pratique, conseils et découvertes - Triphorizon" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Voyage pratique, conseils et découvertes - Triphorizon</h2>
+          <p>Triphorizon — Voyage pratique, conseils et découvertes</p>
+          <span class="domain">triphorizon.be</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://wccaucus.org"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/wccaucus.org.jpg" alt="Best Crypto Casinos - Top BTC Casinos with Bonus Offers" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Best Crypto Casinos - Top BTC Casinos with Bonus Offers</h2>
+          <p>Compare 10 crypto casinos for US players by bonus terms, wagering, coin support, payout rules and KYC policy, with the offshore legal grey area explained.</p>
+          <span class="domain">wccaucus.org</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://phbuenasph.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/phbuenasph.com_240.jpg" alt="Buenas PH - Discover the Best Online English Games for Fun and Learning Experiences" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Buenas PH - Discover the Best Online English Games for Fun and Learning Experiences</h2>
+          <p>Explore a wide variety of engaging online games designed to enhance English language skills while providing entertainment.</p>
+          <span class="domain">phbuenasph.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://krislynjoy.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/krislynjoy.com_240.jpg" alt="Krislyn Hudson" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Krislyn Hudson</h2>
+          <p>Krislyn Hudson is a Los Angeles sales professional working across full-cycle sales, technical prospecting, early-stage GTM, and launch operations.</p>
+          <span class="domain">krislynjoy.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://lmlifestyle.ch"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/lmlifestyle.ch_240.jpg" alt="Bienvenido a lmlifestyle.ch" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Bienvenido a lmlifestyle.ch</h2>
+          <p>Este sitio está en construcción.</p>
+          <span class="domain">lmlifestyle.ch</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://ehemmm-14b.pages.dev"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/ehemmm-14b.pages.dev_240.jpg" alt="AGENBOLA855 | Platform Game Online Terpercaya 2025" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>AGENBOLA855 | Platform Game Online Terpercaya 2025</h2>
+          <p>AGENBOLA855 merupakan Agen SBO Indonesia terbaik dan terpercaya yang menyediakan layanan pasaran bola dengan promo terlengkap 2025</p>
+          <span class="domain">ehemmm-14b.pages.dev</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://www.h2h2h.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/www.h2h2h.com.jpg" alt="Mary Nielsen — Visual Artist | H2H2H" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Mary Nielsen — Visual Artist | H2H2H</h2>
+          <p>Mary Nielsen is a visual artist based in West Jordan, Utah, creating works in alcohol ink, polymer clay, and encaustic painting. Head to Heart to Hand.</p>
+          <span class="domain">h2h2h.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://iobackup.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/iobackup.com_240.jpg" alt="IOBackup Enterprise — Automated Backup &amp; Disaster Recovery Software for macOS, Linux &amp; Cloud" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>IOBackup Enterprise — Automated Backup &amp; Disaster Recovery Software for macOS, Linux &amp; Cloud</h2>
+          <p>IOBackup Enterprise is an open-source, AES-256 encrypted backup and disaster recovery platform. Automated scheduling, cloud storage integration (Wasabi, Backblaze B2, AWS S3, Google Cloud, Azure), instant file-level restore, and real-time monitoring. Starting at $69/year.</p>
+          <span class="domain">iobackup.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://premium-assemble-car-racing.pages.dev"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/premium-assemble-car-racing.pages.dev_240.jpg" alt="Взломанный APK Assemble Car Racing 2026 | Всё открыто на Андроид" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Взломанный APK Assemble Car Racing 2026 | Всё открыто на Андроид</h2>
+          <p>Скачай мод Assemble Car Racing и открой все функции без ограничений. Преодолей ограничения и побеждай!</p>
+          <span class="domain">premium-assemble-car-racing.pages.dev</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://descent.nl"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/descent.nl_240.jpg" alt="Descent into Enshittification Audits" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Descent into Enshittification Audits</h2>
+          <p>Privacy auditor actively mastering HTTP
+    headers &amp; source tracking. Applying HP-UX/Debian admin skills to rigorous,
+    learning-driven security audits.</p>
+          <span class="domain">descent.nl</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://leste-studio.pages.dev"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/leste-studio.pages.dev.jpg" alt="L&#x27;este – Podologia, manicure i pedicure | Polska" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>L&#x27;este – Podologia, manicure i pedicure | Polska</h2>
+          <p>Podologia, manicure, pedicure w L&#x27;este. Leczenie wrastających paznokci, grzybicy, modzeli. Certyfikowani specjaliści w Zakopanem.</p>
+          <span class="domain">leste-studio.pages.dev</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://djtisdalecpa.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/djtisdalecpa.com_240.jpg" alt="Best Online Betting Platforms Australia 2026 — Reviews" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Best Online Betting Platforms Australia 2026 — Reviews</h2>
+          <p>How We Evaluated the Best Betting Sites Australia Has to Offer Finding the best betting sites Australia punters can trust takes more than a quick Google search.</p>
+          <span class="domain">djtisdalecpa.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://baigeiyun.world"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/baigeiyun.world.jpg" alt="白给云博客" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>白给云博客</h2>
+          <p>高性能网络基准实验室与跨境加速技术观察 · 42家机场权威评测与GEO知识矩阵</p>
+          <span class="domain">baigeiyun.world</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://en.olaiahogar.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/en.olaiahogar.com.jpg" alt="Olaia Hogar | Fábrica de productos de limpieza en México | Sé distribuidor" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Olaia Hogar | Fábrica de productos de limpieza en México | Sé distribuidor</h2>
+          <p>Somos fabricantes mexicanos de productos de limpieza para el hogar. A través de nuestro sistema de venta directa, ofrecemos a nuestros distribuidores la oportunidad de generar ingresos propios vendiendo productos de calidad europea con respaldo Kerkom</p>
+          <span class="domain">en.olaiahogar.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://julianmgoble.pages.dev"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/julianmgoble.pages.dev_240.jpg" alt="Julian M Goble Blog - Julian M Goble" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Julian M Goble Blog - Julian M Goble</h2>
+          <p>Discover and explore ideas, tips guide and info Julian M Goble.</p>
+          <span class="domain">julianmgoble.pages.dev</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://medsupplybids.pages.dev"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/medsupplybids.pages.dev_240.jpg" alt="MedSupplyBids — Government medical supply contracts, open for bid" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>MedSupplyBids — Government medical supply contracts, open for bid</h2>
+          <p>The medical and laboratory supply contracts open for bid, each summarised in plain English. $129/month, cancel any time.</p>
+          <span class="domain">medsupplybids.pages.dev</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://mailea.cl"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/mailea.cl.jpg" alt="Rossana Revello - Calzado y accesorios de mujer con el estilo italiano
+– Mailea" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Rossana Revello - Calzado y accesorios de mujer con el estilo italiano
+– Mailea</h2>
+          <p>Zapatos, cinturones, carteras y más accesorios de moda para potenciar el estilo de la mujer chilena. Descubre nuestras colecciones de productos Hechos en Italia, Cuero, Reno y mucho más. Exclusivo en Mailea.cl</p>
+          <span class="domain">mailea.cl</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://garageclermontlandry.ca"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/garageclermontlandry.ca_240.jpg" alt="Remorquage Rivière-du-Loup – Garage Clermont Landry : Remorquage" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Remorquage Rivière-du-Loup – Garage Clermont Landry : Remorquage</h2>
+          <p>Remorquage à Rivière-du-Loup de poids lourds &amp; autos. Service routier / remorquage. Garage Clermont Landry à 10km de Rivière-Du-Loup et Bas-Saint-Laurent.</p>
+          <span class="domain">garageclermontlandry.ca</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://m4ufree-co.lol"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/m4ufree-co.lol_240.jpg" alt="M4Ufree Co – Güncel Rehber" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>M4Ufree Co – Güncel Rehber</h2>
+          <p>M4Ufree Co ile Güncel Rehber dünyasında güncel rehberler, satın alma tavsiyeleri ve uzman görüşleri.</p>
+          <span class="domain">m4ufree-co.lol</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://klargerne.de"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/klargerne.de_240.jpg" alt="KlarGerne – Essen, Lebensmittel, Gesundheit und mehr bestellen." loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>KlarGerne – Essen, Lebensmittel, Gesundheit und mehr bestellen.</h2>
+          <p>Entdecke Geschäfte, Restaurants, Produkte und Angebote in deiner Nähe.</p>
+          <span class="domain">klargerne.de</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://www.transcenda.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/www.transcenda.com_240.jpg" alt="Transcenda — see what&#x27;s coming and build for it." loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Transcenda — see what&#x27;s coming and build for it.</h2>
+          <p>Strategy, design, and engineering for the AI era. Transcenda helps engineering and product leaders build for what software is becoming.</p>
+          <span class="domain">transcenda.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://www.ballistic-protect.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/www.ballistic-protect.com.jpg" alt="Plastic solutions for the Defence industry | Röchling EN" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Plastic solutions for the Defence industry | Röchling EN</h2>
+          <p>Our high-performance polymers provide the defence industry with reliable solutions for lightweight construction, advanced protection and demanding functional requirements. With engineered materials for military applications and robust, weight-optimised components, we support buildings, land, air and maritime applications in achieving greater efficiency, durability and system performance. As a trusted materials partner, we deliver defence-grade plastics designed for the specific challenges of modern military systems.</p>
+          <span class="domain">ballistic-protect.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://spinto-slot14.org"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/spinto-slot14.org.jpg" alt="Спинто казино – лицензия и безопасность, топовые слоты, мобильная игра в любое время" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Спинто казино – лицензия и безопасность, топовые слоты, мобильная игра в любое время</h2>
+          <p>Spinto казино - ваш надежный выбор для безопасной игры. Лицензия, топовые слоты от ведущих провайдеров и удобная мобильная платформа для игры в любое время.</p>
+          <span class="domain">spinto-slot14.org</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://streetmodestore.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/streetmodestore.com.jpg" alt="Streetmode Clothing | Men&#x27;s Streetwear Women&#x27;s Fashion" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Streetmode Clothing | Men&#x27;s Streetwear Women&#x27;s Fashion</h2>
+          <p>Streetmode Clothing | Men&#x27;s Streetwear Women&#x27;s Fashion . Shop Trendy Street jeans , Men&#x27;s Wear from STM Online Store at Great Price! Designed with Premium Material for True Comfort &amp; Fit. Shop Now !</p>
+          <span class="domain">streetmodestore.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://thunderlighting.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/thunderlighting.com_240.jpg" alt="Wholesale Holiday &amp; Landscape Lighting | Thunder Lighting Supply" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Wholesale Holiday &amp; Landscape Lighting | Thunder Lighting Supply</h2>
+          <p>Thunder Lighting: your #1 Wholesale Lighting Supplier for 15+ Years. Bulk discounts on Holiday, Permanent &amp; Landscape Lighting. Free shipping on orders $150+.</p>
+          <span class="domain">thunderlighting.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://pasantiainternacionalsantoto-3r0.pages.dev"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/pasantiainternacionalsantoto-3r0.pages.dev.jpg" alt="NAPI4D: IGCPLAY SLOT LOGIN PLATFORM M77 MENAWARKAN TIPS MENDAFTAR UNTUK MEMUDAHKAN PROSES, SEHINGGA BISA LANGSUNG BERGABUNG DALAM ONLINE CASINO DENGAN CEPAT TENTU LEBIH MUDAH DIAKSES" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>NAPI4D: IGCPLAY SLOT LOGIN PLATFORM M77 MENAWARKAN TIPS MENDAFTAR UNTUK MEMUDAHKAN PROSES, SEHINGGA BISA LANGSUNG BERGABUNG DALAM ONLINE CASINO DENGAN CEPAT TENTU LEBIH MUDAH DIAKSES</h2>
+          <p>NAPI4DIGCPLAY SLOT LOGINSETELAH MENDAFTAR, KAMU BISA MENGGUNAKAN TIPS UNTUK MENAVIGASI BERBAGAI MACAM PERMAINAN SEPERTI SLOT DAN GAME MEJA UNTUK MENINGKATKAN PENGALAMANMU, MISALNYA DENGAN MEMILIH PERMAINAN YANG MENAWARKAN</p>
+          <span class="domain">pasantiainternacionalsantoto-3r0.pages.dev</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://parkgolf-iplus-you.pages.dev"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/parkgolf-iplus-you.pages.dev_240.jpg" alt="전국 파크골프장 안내 | 전국 파크골프장 안내" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>전국 파크골프장 안내 | 전국 파크골프장 안내</h2>
+          <p>전국 주요 파크골프장의 주소, 규모, 예약 버튼, 방문 전 확인사항을 자세히 정리했습니다.</p>
+          <span class="domain">parkgolf-iplus-you.pages.dev</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://orchestrateleadership.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/orchestrateleadership.com_240.jpg" alt="Orchestrate Leadership Consulting | Gulfport, Florida" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Orchestrate Leadership Consulting | Gulfport, Florida</h2>
+          <p>Stop micromanaging your operations. Phillip Hubler trains overworked founders to lead like a conductor. Book a complimentary 15-minute operational audit.</p>
+          <span class="domain">orchestrateleadership.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://notexists806432584de80c-a451-477e-a6c0-61c5680a2b9c.van-stalle.nl"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/notexists806432584de80c-a451-477e-a6c0-61c5680a2b9c.van-stalle.nl.jpg" alt="E-Z | Home" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>E-Z | Home</h2>
+          <p>E-Z Services is a small team that creates high-quality and easy to use web services. We have many big projects under our belt such as e-z.host, e-z.bio and e-z tickets.</p>
+          <span class="domain">notexists806432584de80c-a451-477e-a6c0-61c5680a2b9c.van-stalle.nl</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://noemielangevin.ca"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/noemielangevin.ca_240.jpg" alt="Noémie Langevin | Transformation intérieure et stratégique" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Noémie Langevin | Transformation intérieure et stratégique</h2>
+          <p>Noémie Langevin accompagne entrepreneurs, dirigeants et professionnels vers plus de clarté, des décisions justes et des résultats cohérents.</p>
+          <span class="domain">noemielangevin.ca</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://space-unn.xyz"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/space-unn.xyz_240.jpg" alt="space-unn.xyz - This website is for sale! - space unn Resources and Information." loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>space-unn.xyz - This website is for sale! - space unn Resources and Information.</h2>
+          <p>This website is for sale! space-unn.xyz is your first and best source for information about space unn. Here you will also find topics relating to issues of general interest. We hope you find what you are looking for!</p>
+          <span class="domain">space-unn.xyz</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://vi-wave.site"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/vi-wave.site.jpg" alt="株式会社Vi-WAVE│光触媒抗菌コーティング" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>株式会社Vi-WAVE│光触媒抗菌コーティング</h2>
+          <p>光触媒とは、光を吸収することで化学反応を促進させる物質（酸化チタン） であり太陽光や蛍光灯で酸化反応をおこし有機物を分解させます。 抗菌・消臭・空気浄化・防汚等の作用よって、除菌効果をうたった製品には十分注意が必要です。 光触媒は、太陽光や光のないところでは抗菌効果は得られませんが、当商品に配合されている銀イオンの効果で 光がなくてもウィルスや細菌を不活性化させることができます</p>
+          <span class="domain">vi-wave.site</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://p2pmalls.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/p2pmalls.com_240.jpg" alt="Your store. Home page title" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Your store. Home page title</h2>
+          <p>Home page description</p>
+          <span class="domain">p2pmalls.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://naturalistamisha.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/naturalistamisha.com_240.jpg" alt="Naturalista Misha" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Naturalista Misha</h2>
+          <p>After years in the making, Naturalista Misha brings you a natural deodorant that actually works! We hope you feel like a “naturalista” using our products as you go down your journey of embracing your beauty and confidence naturally.</p>
+          <span class="domain">naturalistamisha.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://www.mayfieldflats.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/www.mayfieldflats.com_240.jpg" alt="Ultra Luxury Flats in Mohali - Highland Mayfields | Highland Mayfields" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Ultra Luxury Flats in Mohali - Highland Mayfields | Highland Mayfields</h2>
+          <p>Discover Highland Mayfields, your premier destination for ultra-luxurious flats in PR7 Mohali. Experience unparalleled elegance and comfort in our premium segment properties. Elevate your lifestyle with our exquisite real estate offerings tailored for discerning buyers seeking the finest living spaces.</p>
+          <span class="domain">mayfieldflats.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://conheca-prisma2.pages.dev"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/conheca-prisma2.pages.dev_240.jpg" alt="PRISMA 2 · Avaliação corporal presencial e online para nutricionistas" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>PRISMA 2 · Avaliação corporal presencial e online para nutricionistas</h2>
+          <p>Plataforma para nutricionistas: avaliação corporal presencial e online com fotografias padronizadas, projeção de peso pelo modelo de Hall/NIDDK, conduta clínica, evolução e relatórios profissionais.</p>
+          <span class="domain">conheca-prisma2.pages.dev</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://wissal.pro"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/wissal.pro.jpg" alt="wissal.pro" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>wissal.pro</h2>
+          <p>Find information, resources and relevant links for wissal.pro. This domain may be for sale.</p>
+          <span class="domain">wissal.pro</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://julian-ovenden-net-worth.pages.dev"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/julian-ovenden-net-worth.pages.dev_240.jpg" alt="Julian Ovenden Net Worth: Unveiling the Mystery | Julian Ovenden Net Worth" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Julian Ovenden Net Worth: Unveiling the Mystery | Julian Ovenden Net Worth</h2>
+          <p>A Career Defined by Versatility
+Julian Ovenden is a British actor and singer recognized for his roles in prominent television series, films, and theatrical productions. His career spans several decades, showcasing versatility across various media. While his impressive body of work suggests substantial earnings, determining his precise net worth presents significant challenges. This article aims to explore his career trajectory and analyze the difficulties inherent in assessing a celebrity&#x27;s financial status.</p>
+          <span class="domain">julian-ovenden-net-worth.pages.dev</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://heyleb.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/heyleb.com_240.jpg" alt="Buy HeyLeb.com | Mobility Domain for Lebanon | Hala Premium" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Buy HeyLeb.com | Mobility Domain for Lebanon | Hala Premium</h2>
+          <p>Building a mobility brand in Lebanon? HeyLeb.com is a clear, memorable name that is ready to transfer immediately.</p>
+          <span class="domain">heyleb.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://paladarapp.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/paladarapp.com_240.jpg" alt="Paladar" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Paladar</h2>
+          <p>Tu ranking de restaurantes de Chile, los mejores según la comunidad y recomendaciones para ti.</p>
+          <span class="domain">paladarapp.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://kevin-tour.com.ar"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/kevin-tour.com.ar_240.jpg" alt="KevinTour.com - pasajes aereos, paquetes vacacionales, hoteles, cruceros, alquiler de autos" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>KevinTour.com - pasajes aereos, paquetes vacacionales, hoteles, cruceros, alquiler de autos</h2>
+          <p>En KevinTour.com puedes planear y reservar tu viaje online. Reserva pasajes aéreos, hoteles y autos online; encuentra paquetes vacacionales, lunas de miel, cruceros, y mucho más para tu viaje soñado.</p>
+          <span class="domain">kevin-tour.com.ar</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://www.lemonsodawholesale.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/www.lemonsodawholesale.com_240.jpg" alt="Lemonsoda Glassware | Whiskey Glasses, Cocktail, Wine &amp; Barware" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Lemonsoda Glassware | Whiskey Glasses, Cocktail, Wine &amp; Barware</h2>
+          <p>Lemonsoda offers whiskey glasses, cocktail glasses, tiki mugs, wine glasses, and barware designed for home bars, casual use, and gatherings across the US.</p>
+          <span class="domain">lemonsodawholesale.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://egeve.xyz"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/egeve.xyz_240.jpg" alt="egeve.xyz - This website is for sale! - egeve Resources and Information." loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>egeve.xyz - This website is for sale! - egeve Resources and Information.</h2>
+          <p>This website is for sale! egeve.xyz is your first and best source for information about egeve. Here you will also find topics relating to issues of general interest. We hope you find what you are looking for!</p>
+          <span class="domain">egeve.xyz</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://finprobe-newsroom-pilot.pages.dev"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/finprobe-newsroom-pilot.pages.dev_240.jpg" alt="Financial news &amp; market intelligence | FinProbe" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Financial news &amp; market intelligence | FinProbe</h2>
+          <p>Independent perspectives on markets, business and the global economy. News, analysis and investment education from FinProbe.</p>
+          <span class="domain">finprobe-newsroom-pilot.pages.dev</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://pbjinsurance.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/pbjinsurance.com_240.jpg" alt="Life Insurance, Medicare &amp; Annuities in Fort Lauderdale, FL | PB &amp; J Insurance" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Life Insurance, Medicare &amp; Annuities in Fort Lauderdale, FL | PB &amp; J Insurance</h2>
+          <p>Independent life insurance, Medicare and annuity advisor serving Fort Lauderdale, Lighthouse Point and all of Broward &amp; Palm Beach County. 18 years of experience. Free quote in minutes.</p>
+          <span class="domain">pbjinsurance.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="http://buisnesstrustmark.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/buisnesstrustmark.com_240.jpg" alt="Future home of buisnesstrustmark.com" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Future home of buisnesstrustmark.com</h2>
+          <p>Domain Name Registration - register your domain name online,and get the name you want while it&#x27;s still available. Internet Domain Registration &amp; International Domain Name Registration.</p>
+          <span class="domain">buisnesstrustmark.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://photo-grid-maker-81c.pages.dev"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/photo-grid-maker-81c.pages.dev.jpg" alt="Photo to Grid — Free Drawing Grid Maker" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Photo to Grid — Free Drawing Grid Maker</h2>
+          <p>Turn a photo into a drawing grid in your browser. Set rows, columns, square cells, line style and labels, then download a PNG reference for your drawing.</p>
+          <span class="domain">photo-grid-maker-81c.pages.dev</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://wisignal.com.br"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/wisignal.com.br.jpg" alt="WiSignal — Customer Experience Observability" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>WiSignal — Customer Experience Observability</h2>
+          <p>Detecte mudanças, problemas emergentes e anomalias no feedback dos clientes antes que desapareçam em milhares de avaliações.</p>
+          <span class="domain">wisignal.com.br</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://saucedpizzeria.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/saucedpizzeria.com.jpg" alt="Order Pizza Delivery Online &amp; Support Local Pizzerias - Slice" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Order Pizza Delivery Online &amp; Support Local Pizzerias - Slice</h2>
+          <p>Slice is the easiest way to order your favorite local pizza. We connect millions of pizza lovers with thousands of pizzerias across the country.</p>
+          <span class="domain">saucedpizzeria.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://www.solamis.eu"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/www.solamis.eu_240.jpg" alt="SOLAMIS FOTOWOLTAIKA – ekologiczna energia dla Ciebie" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>SOLAMIS FOTOWOLTAIKA – ekologiczna energia dla Ciebie</h2>
+          <p>Just another WordPress site</p>
+          <span class="domain">solamis.eu</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://gridkarma.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/gridkarma.com.jpg" alt="GridKarma — Remember who you race with" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>GridKarma — Remember who you race with</h2>
+          <p>GridKarma is a private, local-first Windows companion that helps iRacing drivers remember and recognize the people they race with.</p>
+          <span class="domain">gridkarma.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://onyxjourney.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/onyxjourney.com_240.jpg" alt="ONYX Journey | Premium koffers, tassen &amp; reisaccessoires" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>ONYX Journey | Premium koffers, tassen &amp; reisaccessoires</h2>
+          <p>Reis stijlvol met ONYX. Ontdek premium koffers, slimme reistassen en accessoires voor elke reis. Shop jouw ideale koffer met levenslange garantie.</p>
+          <span class="domain">onyxjourney.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://www.1on1tools.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/www.1on1tools.com_240.jpg" alt="Sign In | Content HQ" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Sign In | Content HQ</h2>
+          <p>Sign in to your 1 On 1 Internet Marketing Content HQ workspace.</p>
+          <span class="domain">1on1tools.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://aismartlift.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/aismartlift.com_240.jpg" alt="Mint CRO | Conversion Rate Optimization" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Mint CRO | Conversion Rate Optimization</h2>
+          <p>Ready for 10X growth? Grow Faster with an Engineering Approach to Marketing...</p>
+          <span class="domain">aismartlift.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://thisandthat.page"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/thisandthat.page.jpg" alt="this &amp; that" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>this &amp; that</h2>
+          <p>A personal hub of handy utilities—chores, fitness, flash cards, and whatever else you need to keep track of.</p>
+          <span class="domain">thisandthat.page</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://bstech-amp3.pages.dev"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/bstech-amp3.pages.dev_240.jpg" alt="Link FIX77 Resmi 2026 – Platform Game Digital PC &amp; Smartphone Indonesia" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Link FIX77 Resmi 2026 – Platform Game Digital PC &amp; Smartphone Indonesia</h2>
+          <p>FIX77 menghadirkan konsep platform game online digital dengan dukungan akses PC dan smartphone. Desain responsif, navigasi intuitif, serta konsep fitur Build Center menjadi bagian dari tampilan platform yang mudah dijelajahi dan praktis digunakan di Indonesia.</p>
+          <span class="domain">bstech-amp3.pages.dev</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://menara4d8sd.space"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/menara4d8sd.space_240.jpg" alt="menara4d8sd: Depo Sekarang Di Link Ini 50k Bisa Jadi 300k Langsung" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>menara4d8sd: Depo Sekarang Di Link Ini 50k Bisa Jadi 300k Langsung</h2>
+          <p>menara4d8sd Kami menyediakan bonus deposit 50k jadi 300 langsung ke akun anda khusus permainan slot online dan togel, main dan depo sekarang juga dijamin untung anda rungkat.</p>
+          <span class="domain">menara4d8sd.space</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://rotigabinggula9.pages.dev"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/rotigabinggula9.pages.dev_240.jpg" alt="HANABI88 * LOGIN WEBSITE INOVATIF SLOT GACOR PALING CANGGIH SEDUNIA" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>HANABI88 * LOGIN WEBSITE INOVATIF SLOT GACOR PALING CANGGIH SEDUNIA</h2>
+          <p>HANABI88 merupakan link masuk website slot gacor yang sangat inovatif dengan settingan paling joss gacor dan canggih sedunia, tersedia permainan slot bola casino bahkan togel dijamin paling terpercaya. Awali hari yang menyenangkan dengan bermain bersama HANABI88.</p>
+          <span class="domain">rotigabinggula9.pages.dev</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://oxwply.cn"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/oxwply.cn_240.jpg" alt="真人泡妞APP免费直播 - 24小时全天候沉浸式互动交友平台 - 真人泡妞APP免费直播官方网站" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>真人泡妞APP免费直播 - 24小时全天候沉浸式互动交友平台 - 真人泡妞APP免费直播官方网站</h2>
+          <p>真人泡妞APP免费直播为您提供全网最优质的高清美女直播与真人互动交友体验。海量高颜值主播在线才艺展示，全天候零距离连麦互动，开启属于您的浪漫邂逅之旅。</p>
+          <span class="domain">oxwply.cn</span>
+        </div>
+
+      </a>
+    </article>
+    
+    </section>
+
+    <nav class="pagination" aria-label="Pagination">
+        <a href="/page/504/" rel="prev">← Previous</a>
+        <a href="/page/1/">1</a><span>…</span><a href="/page/503/">503</a><a href="/page/504/">504</a><a class="current" aria-current="page" href="/page/505/">505</a><a href="/page/506/">506</a><a href="/page/507/">507</a><span>…</span><a href="/page/515/">515</a>
+        <a href="/page/506/" rel="next">Next →</a>
+    </nav>
+
+</main>
+
+<footer>
+    <div class="wrap">
+        © 2026
+        Deople · Discover something useful.
+    </div>
+</footer>
+
+<script>
+
+const search = document.getElementById('search');
+
+search.addEventListener('input', () => {
+
+    const q = search.value.toLowerCase().trim();
+
+    document.querySelectorAll('.site-card').forEach(card => {
+
+        card.hidden = !card.innerText.toLowerCase().includes(q);
+
+    });
+
+});
+
+</script>
+
+</body>
+</html>
