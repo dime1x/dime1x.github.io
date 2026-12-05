@@ -1,0 +1,898 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+
+<meta charset="utf-8">
+
+<meta name="viewport"
+      content="width=device-width, initial-scale=1">
+
+<title>Explore Websites – Deople | Page 581</title>
+
+<meta name="description"
+      content="Discover 27 websites on Deople. Explore useful websites, tools and online resources.">
+
+<link rel="canonical"
+      href="https://deople.ai/page/581/">
+
+<meta name="robots"
+      content="index,follow">
+
+<!-- Homepage Favicon -->
+<link rel="icon"
+      type="image/svg+xml"
+      href="/favicon.svg">
+
+<!-- Google AdSense -->
+<script async
+src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7043421450416431"
+crossorigin="anonymous"></script>
+
+<!-- Google Analytics -->
+<script async
+src="https://www.googletagmanager.com/gtag/js?id=G-384RKFQQZQ"></script>
+
+<script>
+window.dataLayer = window.dataLayer || [];
+
+function gtag() {
+    dataLayer.push(arguments);
+}
+
+gtag('js', new Date());
+gtag('config', 'G-384RKFQQZQ');
+</script>
+
+<style>
+
+:root {
+    color-scheme: dark;
+    --bg: #090d16;
+    --panel: #111827;
+    --muted: #9ca3af;
+    --line: #263244;
+    --text: #f3f4f6;
+    --blue: #3685ff;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 15px/1.55 Inter, ui-sans-serif,
+         system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.wrap {
+    width: min(1180px, calc(100% - 32px));
+    margin: auto;
+}
+
+header {
+    border-bottom: 1px solid var(--line);
+    background: #0b1220;
+}
+
+.top {
+    height: 68px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: -1.2px;
+}
+
+.logo b {
+    color: var(--blue);
+}
+
+.top small {
+    color: var(--muted);
+}
+
+main {
+    padding: 34px 0 60px;
+}
+
+.intro {
+    margin-bottom: 24px;
+}
+
+h1 {
+    font-size: clamp(26px, 4vw, 38px);
+    line-height: 1.15;
+    margin: 0 0 8px;
+    letter-spacing: -1px;
+}
+
+.intro p {
+    color: var(--muted);
+    margin: 0;
+}
+
+.tools {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    margin: 22px 0;
+}
+
+input {
+    width: 100%;
+    max-width: 440px;
+    background: #111827;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 12px 14px;
+    color: white;
+    font: inherit;
+    outline: none;
+}
+
+input:focus {
+    border-color: var(--blue);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.site-card {
+    min-width: 0;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 13px;
+    overflow: hidden;
+    transition: transform .16s, border-color .16s;
+}
+
+.site-card:hover {
+    transform: translateY(-3px);
+    border-color: #477fc9;
+}
+
+.preview {
+    height: 170px;
+    background: #0b1220;
+    overflow: hidden;
+}
+
+.thumb {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.placeholder {
+    display: grid;
+    place-items: center;
+    color: #64748b;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.card-body {
+    padding: 13px 14px 15px;
+}
+
+h2 {
+    font-size: 15px;
+    line-height: 1.35;
+    margin: 0 0 7px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.card-body p {
+    font-size: 13px;
+    color: var(--muted);
+    height: 40px;
+    overflow: hidden;
+    margin: 0 0 10px;
+}
+
+.domain {
+    font-size: 12px;
+    color: #75aaff;
+    overflow-wrap: anywhere;
+}
+
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 34px 0;
+}
+
+.pagination a,
+.pagination span {
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 8px 12px;
+    color: #cbd5e1;
+}
+
+.pagination .current {
+    background: var(--blue);
+    border-color: var(--blue);
+    color: white;
+}
+
+footer {
+    border-top: 1px solid var(--line);
+    padding: 24px 0;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+@media(max-width:900px) {
+
+    .grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+}
+
+@media(max-width:650px) {
+
+    .grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .preview {
+        height: 125px;
+    }
+
+    .card-body {
+        padding: 10px;
+    }
+
+    .card-body p {
+        font-size: 12px;
+    }
+
+}
+
+@media(max-width:380px) {
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .preview {
+        height: 180px;
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <div class="wrap top">
+        <a class="logo" href="/">Ð<b>eople</b></a>
+        <small>Website discovery</small>
+    </div>
+</header>
+
+<main class="wrap">
+
+    <section class="intro">
+        <h1>Explore websites</h1>
+        <p>
+            Discover useful websites, tools and resources
+            from around the web.
+        </p>
+    </section>
+
+    <div class="tools">
+        <input
+            id="search"
+            type="search"
+            placeholder="Search websites on this page…"
+            aria-label="Search websites on this page">
+    </div>
+
+    <section class="grid" id="site-grid">
+        
+    <article class="site-card">
+      <a class="site-link"
+         href="https://www.triple-point.io"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/www.triple-point.io_240.jpg" alt="Triple Point LLC — Software that fits how you work" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Triple Point LLC — Software that fits how you work</h2>
+          <p>Triple Point LLC builds custom software, connects the apps you already use, and puts AI to work inside your business. No bloated platforms. No duct tape.</p>
+          <span class="domain">triple-point.io</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://fixtoto78.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/fixtoto78.com.jpg" alt="FIXTOTO - Link Akses Game Online Resmi Terbaik Dan Terpercaya Hari Ini" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>FIXTOTO - Link Akses Game Online Resmi Terbaik Dan Terpercaya Hari Ini</h2>
+          <p>FIXTOTO adalah situs game online yang menyediakan berbagai macam permainan link resmi terbaik dengan tampilan modren dan ringan serta tidak pernah maintence.</p>
+          <span class="domain">fixtoto78.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://albertcavesdmd.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/albertcavesdmd.com.jpg" alt="Dentist in Columbus GA | Cosmetic Dentistry | Dental Implants" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Dentist in Columbus GA | Cosmetic Dentistry | Dental Implants</h2>
+          <p>The dentist office of Dr. Caves is located in Columbus, Georgia. He specializes in Cosmetic Dentistry, Dental Implants, Dental Crowns, Porcelain Veneers.</p>
+          <span class="domain">albertcavesdmd.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://euvagents.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/euvagents.com.jpg" alt="EUVAgents.com for sale | Spaceship.com" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>EUVAgents.com for sale | Spaceship.com</h2>
+          <p>EUVAgents.com is for sale on Spaceship. Secure checkout and quick transfer. See all purchase options. No hidden fees.</p>
+          <span class="domain">euvagents.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://lista-de-tarefas-vinicius.pages.dev"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/lista-de-tarefas-vinicius.pages.dev_240.jpg" alt="Lista de tarefas" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Lista de tarefas</h2>
+          <p>Suas tarefas no seu aparelho. Calendário, grupos, Kanban e visualizações, mesmo sem internet.</p>
+          <span class="domain">lista-de-tarefas-vinicius.pages.dev</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://riches159x.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/riches159x.com.jpg" alt="Riches159 สล็อตเว็บตรง ฝากถอนไม่มีขั้นต่ำ ระบบออโต้ เล่นง่าย" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Riches159 สล็อตเว็บตรง ฝากถอนไม่มีขั้นต่ำ ระบบออโต้ เล่นง่าย</h2>
+          <p>Riches159 สล็อตเว็บตรงและคาสิโนออนไลน์ ไม่ผ่านเอเย่นต์ ฝากถอนไม่มีขั้นต่ำด้วยระบบออโต้ เล่นง่ายบนมือถือ พร้อมโปรโมชั่นสำหรับสมาชิก สมัครได้ตลอด 24 ชั่วโมง</p>
+          <span class="domain">riches159x.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://frontporchsuppers.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/frontporchsuppers.com_240.jpg" alt="Front Porch Suppers" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Front Porch Suppers</h2>
+          <p>Homemade meals, delivered fresh.</p>
+          <span class="domain">frontporchsuppers.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://easyai.co.kr"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/easyai.co.kr.jpg" alt="(주) 이지에이아이" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>(주) 이지에이아이</h2>
+          <p>이지에이아이는 국내문제를 해결하고 글로벌 시장으로 기술을 수출하기 위해 설립되었습니다</p>
+          <span class="domain">easyai.co.kr</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://maximilian-schoener.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/maximilian-schoener.com.jpg" alt="LiM Webdesign &amp; Webhosting" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>LiM Webdesign &amp; Webhosting</h2>
+          <p>Alles aus einer Hand: Domainregistrierung, Webhosting, Emailserver, Webdesign &amp; Social Media-Betreuung...</p>
+          <span class="domain">maximilian-schoener.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://estynhulbert.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/estynhulbert.com_240.jpg" alt="Estyn Hulbert Jewelry" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Estyn Hulbert Jewelry</h2>
+          <p>Artisan jewelry handcrafted by 4th generation artist in New York’s Hudson Valley. Pearl and gemstone designs by Estyn Hulbert and Jessica Rose.</p>
+          <span class="domain">estynhulbert.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://sagami-tsuushin.net"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/sagami-tsuushin.net_240.jpg" alt="相模通信システム | 情報通信システムの構築・施工 | Japan, 神奈川県横浜市" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>相模通信システム | 情報通信システムの構築・施工 | Japan, 神奈川県横浜市</h2>
+          <p>相模通信システムは情報通信システムの構築・施工をメインとした技術者集団です。光/無線LAN（Wi-fi）配線設備工事、PBX設備工事など様々な通信システムの構築を得意としている会社です。</p>
+          <span class="domain">sagami-tsuushin.net</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://refluenced-ag.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/refluenced-ag.com_240.jpg" alt="Nano- &amp; Micro-Influencer Marketing Plattform | Refluenced" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Nano- &amp; Micro-Influencer Marketing Plattform | Refluenced</h2>
+          <p>Refluenced ist die Influencer Marketing Plattform für Micro- und Nano-Creator. Über 30.000 verifizierte Influencer briefen und als Paid Ads schalten.</p>
+          <span class="domain">refluenced-ag.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://everlightandpine-web.pages.dev"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/everlightandpine-web.pages.dev_240.jpg" alt="Everlight and Pine | Utah wedding photography and videography" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Everlight and Pine | Utah wedding photography and videography</h2>
+          <p>Everlight and Pine is a Utah wedding photography and videography studio serving Salt Lake City, West Valley City, West Jordan, Provo and Orem — a small team of photographers and videographers, led by owner Rachel Bellisle.</p>
+          <span class="domain">everlightandpine-web.pages.dev</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://makler-wagner.at"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/makler-wagner.at_240.jpg" alt="Versicherungsmakler Robert Wagner | Wiener Neudorf" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Versicherungsmakler Robert Wagner | Wiener Neudorf</h2>
+          <p>Unabhängiger Versicherungsmakler in Wiener Neudorf (Bezirk Mödling): persönliche Beratung, Vergleich aller Anbieter nach Preis und Leistung, Hilfe im Schadensfall. 15 Online-Vergleichsrechner.</p>
+          <span class="domain">makler-wagner.at</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://datsumougoods.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/datsumougoods.com_240.jpg" alt="Berita Terkini Hari ini, - Kabar Akurat Terpercaya" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Berita Terkini Hari ini, - Kabar Akurat Terpercaya</h2>
+          <p>Kabar Akurat Terpercaya</p>
+          <span class="domain">datsumougoods.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://wangquzhibowangc.com.cn"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/wangquzhibowangc.com.cn.jpg" alt="网球直播网 · 高清网球赛事直播平台" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>网球直播网 · 高清网球赛事直播平台</h2>
+          <p>网球直播网为您提供最全的网球赛事高清直播，覆盖ATP、WTA、大满贯、大师赛等热门比赛，实时比分与专家解说，随时随地畅享网球精彩。</p>
+          <span class="domain">wangquzhibowangc.com.cn</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://one-shift-marketing.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/one-shift-marketing.com_240.jpg" alt="個人事業主Web集客代行｜ONE SHIFT Marketing" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>個人事業主Web集客代行｜ONE SHIFT Marketing</h2>
+          <p>個人事業主Web集客代行ならONE SHIFT Marketing。制作・LINE・MEO・SNSまで一気通貫で売上導線を最適化。</p>
+          <span class="domain">one-shift-marketing.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://autoworxkc.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/autoworxkc.com.jpg" alt="KC Autoworx | Automotive Repair | Kansas City" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>KC Autoworx | Automotive Repair | Kansas City</h2>
+          <p>KC AutoWorx is a full service automotive repair servicing Kansas City. From oil changes &amp; alignments to full engine replacements. We service fleets &amp; do custom builds.</p>
+          <span class="domain">autoworxkc.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://vm77784.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/vm77784.com.jpg" alt="vm777.com - Aplikasi Android Terpercaya untuk Semua Kebutuhan Digital" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>vm777.com - Aplikasi Android Terpercaya untuk Semua Kebutuhan Digital</h2>
+          <p>Download vm777 APK resmi dan terpercaya. Aplikasi Android gratis dengan fitur lengkap, keamanan tinggi, performa optimal, dan tanpa iklan mengganggu. Trusted oleh jutaan pengguna Indonesia.</p>
+          <span class="domain">vm77784.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://ohanahwv.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/ohanahwv.com_240.jpg" alt="Home - OHANA Hungarian Wirehaired Vizsla" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Home - OHANA Hungarian Wirehaired Vizsla</h2>
+          <p>Hungarian Wirehaired Vizsla are a Dog for All Purposes. The breed is suited to active households. As ‘working dogs’, they thrive in an environment where they are actively engaged, and training with an HPR specialist / club is advised.</p>
+          <span class="domain">ohanahwv.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://lostiosproximamente.pages.dev"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/lostiosproximamente.pages.dev_240.jpg" alt="LOS TIOS | CREAMOS TU ARTE" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>LOS TIOS | CREAMOS TU ARTE</h2>
+          <p>LOS TIOS — Estudio de grabación. Próximamente.</p>
+          <span class="domain">lostiosproximamente.pages.dev</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://freeassurance.co.uk"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/freeassurance.co.uk_240.jpg" alt="Free Assurance UK | Expert No Win No Fee Solicitors UK" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Free Assurance UK | Expert No Win No Fee Solicitors UK</h2>
+          <p>Specialist personal injury and medical negligence solicitors. We help you secure maximum compensation with 100% No Win No Fee. Start your claim online today.</p>
+          <span class="domain">freeassurance.co.uk</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://hitclubb.bet"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/hitclubb.bet_240.jpg" alt="HITCLUB Soicau – Link tải game HIT CLUB tốc độ cao Số #1 2026" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>HITCLUB Soicau – Link tải game HIT CLUB tốc độ cao Số #1 2026</h2>
+          <p>HIT CLUB | m.timebet523.com - Link vào cổng game đổi thưởng HITCLUB chính hãng, được người chơi bình chọn cổng game bài ăn tiền thật Top #1 2026</p>
+          <span class="domain">hitclubb.bet</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://www.7gnomov.pro"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/www.7gnomov.pro_240.jpg" alt="Услуги сиделок в Сургуте - Патронажная служба &quot;7Гномов&quot;" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Услуги сиделок в Сургуте - Патронажная служба &quot;7Гномов&quot;</h2>
+          <p>Профессиональные услуги сиделок для пожилых людей, лежачих больных и инвалидов в Сургуте. На дому и в стационаре, с частичной занятостью и на круглые сутки.</p>
+          <span class="domain">7gnomov.pro</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://hemat138id.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/hemat138id.com_240.jpg" alt="HEMAT138 - Situs Terbaik Buat Para Pemain Game Slot Online Diakhir Pekan" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>HEMAT138 - Situs Terbaik Buat Para Pemain Game Slot Online Diakhir Pekan</h2>
+          <p>HEMAT138 merupakan situs terbaik buat para pemain game slot online diakhir pekan di Indonesia, dengan akses login yang mudah dan bonus fantatis setiap hari disini..</p>
+          <span class="domain">hemat138id.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://haciendamartil.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/haciendamartil.com_240.jpg" alt="Hacienda Martil" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Hacienda Martil</h2>
+          <p>Un voyage est la seule chose qui s&#x27;achète et vous rend plus riche.</p>
+          <span class="domain">haciendamartil.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="http://smartflix.ru"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/smartflix.ru.jpg" alt="Smartflix — умные технологии, советы и лайфхаки" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Smartflix — умные технологии, советы и лайфхаки</h2>
+          <p>Новости высоких технологий, смартфоны, гаджеты, приложения и ИИ. Инструкции, советы и лайфхаки.</p>
+          <span class="domain">smartflix.ru</span>
+        </div>
+
+      </a>
+    </article>
+    
+    </section>
+
+    <nav class="pagination" aria-label="Pagination">
+        <a href="/page/580/" rel="prev">← Previous</a>
+        <a href="/page/1/">1</a><span>…</span><a href="/page/579/">579</a><a href="/page/580/">580</a><a class="current" aria-current="page" href="/page/581/">581</a>
+        
+    </nav>
+
+</main>
+
+<footer>
+    <div class="wrap">
+        © 2026
+        Deople · Discover something useful.
+    </div>
+</footer>
+
+<script>
+
+const search = document.getElementById('search');
+
+search.addEventListener('input', () => {
+
+    const q = search.value.toLowerCase().trim();
+
+    document.querySelectorAll('.site-card').forEach(card => {
+
+        card.hidden = !card.innerText.toLowerCase().includes(q);
+
+    });
+
+});
+
+</script>
+
+</body>
+</html>
