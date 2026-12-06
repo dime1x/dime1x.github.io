@@ -1,0 +1,963 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+
+<meta charset="utf-8">
+
+<meta name="viewport"
+      content="width=device-width, initial-scale=1">
+
+<title>Explore Websites – Deople | Page 624</title>
+
+<meta name="description"
+      content="Discover 30 websites on Deople. Explore useful websites, tools and online resources.">
+
+<link rel="canonical"
+      href="https://deople.ai/page/624/">
+
+<meta name="robots"
+      content="index,follow">
+
+<!-- Homepage Favicon -->
+<link rel="icon"
+      type="image/svg+xml"
+      href="/favicon.svg">
+
+<!-- Google AdSense -->
+<script async
+src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7043421450416431"
+crossorigin="anonymous"></script>
+
+<!-- Google Analytics -->
+<script async
+src="https://www.googletagmanager.com/gtag/js?id=G-384RKFQQZQ"></script>
+
+<script>
+window.dataLayer = window.dataLayer || [];
+
+function gtag() {
+    dataLayer.push(arguments);
+}
+
+gtag('js', new Date());
+gtag('config', 'G-384RKFQQZQ');
+</script>
+
+<style>
+
+:root {
+    color-scheme: dark;
+    --bg: #090d16;
+    --panel: #111827;
+    --muted: #9ca3af;
+    --line: #263244;
+    --text: #f3f4f6;
+    --blue: #3685ff;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 15px/1.55 Inter, ui-sans-serif,
+         system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.wrap {
+    width: min(1180px, calc(100% - 32px));
+    margin: auto;
+}
+
+header {
+    border-bottom: 1px solid var(--line);
+    background: #0b1220;
+}
+
+.top {
+    height: 68px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: -1.2px;
+}
+
+.logo b {
+    color: var(--blue);
+}
+
+.top small {
+    color: var(--muted);
+}
+
+main {
+    padding: 34px 0 60px;
+}
+
+.intro {
+    margin-bottom: 24px;
+}
+
+h1 {
+    font-size: clamp(26px, 4vw, 38px);
+    line-height: 1.15;
+    margin: 0 0 8px;
+    letter-spacing: -1px;
+}
+
+.intro p {
+    color: var(--muted);
+    margin: 0;
+}
+
+.tools {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    margin: 22px 0;
+}
+
+input {
+    width: 100%;
+    max-width: 440px;
+    background: #111827;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 12px 14px;
+    color: white;
+    font: inherit;
+    outline: none;
+}
+
+input:focus {
+    border-color: var(--blue);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.site-card {
+    min-width: 0;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 13px;
+    overflow: hidden;
+    transition: transform .16s, border-color .16s;
+}
+
+.site-card:hover {
+    transform: translateY(-3px);
+    border-color: #477fc9;
+}
+
+.preview {
+    height: 170px;
+    background: #0b1220;
+    overflow: hidden;
+}
+
+.thumb {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.placeholder {
+    display: grid;
+    place-items: center;
+    color: #64748b;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.card-body {
+    padding: 13px 14px 15px;
+}
+
+h2 {
+    font-size: 15px;
+    line-height: 1.35;
+    margin: 0 0 7px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.card-body p {
+    font-size: 13px;
+    color: var(--muted);
+    height: 40px;
+    overflow: hidden;
+    margin: 0 0 10px;
+}
+
+.domain {
+    font-size: 12px;
+    color: #75aaff;
+    overflow-wrap: anywhere;
+}
+
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 34px 0;
+}
+
+.pagination a,
+.pagination span {
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 8px 12px;
+    color: #cbd5e1;
+}
+
+.pagination .current {
+    background: var(--blue);
+    border-color: var(--blue);
+    color: white;
+}
+
+footer {
+    border-top: 1px solid var(--line);
+    padding: 24px 0;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+@media(max-width:900px) {
+
+    .grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+}
+
+@media(max-width:650px) {
+
+    .grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .preview {
+        height: 125px;
+    }
+
+    .card-body {
+        padding: 10px;
+    }
+
+    .card-body p {
+        font-size: 12px;
+    }
+
+}
+
+@media(max-width:380px) {
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .preview {
+        height: 180px;
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <div class="wrap top">
+        <a class="logo" href="/">Ð<b>eople</b></a>
+        <small>Website discovery</small>
+    </div>
+</header>
+
+<main class="wrap">
+
+    <section class="intro">
+        <h1>Explore websites</h1>
+        <p>
+            Discover useful websites, tools and resources
+            from around the web.
+        </p>
+    </section>
+
+    <div class="tools">
+        <input
+            id="search"
+            type="search"
+            placeholder="Search websites on this page…"
+            aria-label="Search websites on this page">
+    </div>
+
+    <section class="grid" id="site-grid">
+        
+    <article class="site-card">
+      <a class="site-link"
+         href="https://at.bemymethod.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/at.bemymethod.com.jpg" alt="AI Assistants for Service Businesses | MyMethod AI" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>AI Assistants for Service Businesses | MyMethod AI</h2>
+          <p>MyMethod builds AI assistants that answer every call, book jobs, and follow up. Trained on your business, wired into your systems, and coached every month.</p>
+          <span class="domain">at.bemymethod.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://site-olympiaseptic-com.pages.dev"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/site-olympiaseptic-com.pages.dev.jpg" alt="Olympia Septic | Inspection, Pumping &amp; Repair in Olympia, WA" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Olympia Septic | Inspection, Pumping &amp; Repair in Olympia, WA</h2>
+          <p>Septic services in Olympia, WA for home sales, trouble calls, and routine pumping. An evaluation first, then only the work the findings call for.</p>
+          <span class="domain">site-olympiaseptic-com.pages.dev</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://sargeantantibodies.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/sargeantantibodies.com.jpg" alt="Home - Robert Sargeant Antibodies" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Home - Robert Sargeant Antibodies</h2>
+          <p>Custom Antibody Production at the Sargeant Antibody Facility in Ramona, California, USA</p>
+          <span class="domain">sargeantantibodies.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://huangguoplay9.cn"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/huangguoplay9.cn.jpg" alt="黄果剧场-免费观看，重生权谋短剧抢先看，好看的短剧天天有" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>黄果剧场-免费观看，重生权谋短剧抢先看，好看的短剧天天有</h2>
+          <p>黄果剧场免费观看，上架全网高分好剧，闪婚、追妻、逆袭、民国等多种类型可选，剧场精选好剧，热门短剧片库，魔改剧集新结局合集，甜宠题材专区，热门权谋正片推荐。黄果剧场每天都有新剧看。</p>
+          <span class="domain">huangguoplay9.cn</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://mtsp-999.pages.dev"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/mtsp-999.pages.dev_240.jpg" alt="爱欲韩漫 - 沉浸式韩漫影视体验" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>爱欲韩漫 - 沉浸式韩漫影视体验</h2>
+          <p>爱欲韩漫是一个专注于韩国浪漫与情感题材的影视视频网站，提供丰富的韩漫改编影视作品，带你进入充满爱与欲望的视觉盛宴。</p>
+          <span class="domain">mtsp-999.pages.dev</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://varmeforalla.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/varmeforalla.com.jpg" alt="Fiesta Terrassvärmare | Mest värme för pengarna | Värme För Alla
+– Värme för alla" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Fiesta Terrassvärmare | Mest värme för pengarna | Värme För Alla
+– Värme för alla</h2>
+          <p>Värme För Alla erbjuder högkvalitativa gasolvärmare med hög värmeutveckling för din uteplats. Fiesta är det fabrikat som försett restauranger med värme i hela 25 år. 3 års garanti för privatbruk. Fiesta är för dig som vill ha kvalitet.</p>
+          <span class="domain">varmeforalla.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://roasttiltoast.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/roasttiltoast.com_240.jpg" alt="Roast &#x27;til Toast" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Roast &#x27;til Toast</h2>
+          <p>Roast &#x27;til Toast coffee cart: private event bookings, custom signature drinks and weekend pickup orders, Saturday and Sunday 10am to 4pm.</p>
+          <span class="domain">roasttiltoast.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://vishflix.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/vishflix.com.jpg" alt="VishFlix — Where to Watch Movies &amp; IPL 2026 in India | Netflix, Prime, JioHotstar" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>VishFlix — Where to Watch Movies &amp; IPL 2026 in India | Netflix, Prime, JioHotstar</h2>
+          <p>VishFlix: India&#x27;s #1 movie &amp; OTT discovery platform. Watch IPL 2026 live on JioHotstar. Find Bollywood, Hollywood, Tamil, Telugu, Kannada, Korean movies on Netflix, Amazon Prime Video, Zee5, SonyLIV &amp; more. Free streaming guide for India 2026.</p>
+          <span class="domain">vishflix.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://filtreaumaroc.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/filtreaumaroc.com.jpg" alt="Filtre à Eau au Maroc — Eau Pure et Saine | filtreaumaroc" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Filtre à Eau au Maroc — Eau Pure et Saine | filtreaumaroc</h2>
+          <p>Filtre à eau au Maroc : robinet, carafe, anti-calcaire, UV. Livraison rapide, installation, garantie 2 ans. Demandez votre devis gratuit en ligne.</p>
+          <span class="domain">filtreaumaroc.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://berncreativework.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/berncreativework.com_240.jpg" alt="BernCreativeWork – Words. Music. More." loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>BernCreativeWork – Words. Music. More.</h2>
+          <p>With over 20 years of experience in music and publishing, I am excited to collaborate on creative projects—from books to songs to photography and more. I have worked on hundreds of publications and dozens of music releases, wearing hats from author to editor to producer to performer. Tell me what you need, and I can…</p>
+          <span class="domain">berncreativework.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://nicholemamaboutique.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/nicholemamaboutique.com_240.jpg" alt="Nichole Mama Boutique LLC
+ – NICHOLE MAMA BOUTIQUE" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Nichole Mama Boutique LLC
+ – NICHOLE MAMA BOUTIQUE</h2>
+          <p>Women’s clothing and accessories, baby shower gifts, jewelry, customers and so much more!</p>
+          <span class="domain">nicholemamaboutique.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://lightning-leads.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/lightning-leads.com_240.jpg" alt="Route App for Door-to-Door Sales Teams | Lightning Leads" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Route App for Door-to-Door Sales Teams | Lightning Leads</h2>
+          <p>Knock homes that just came off the market in tight routes, get the owner&#x27;s contact at the door, and let managers hand out turf. Free plan to try a route.</p>
+          <span class="domain">lightning-leads.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://efainvestment.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/efainvestment.com_240.jpg" alt="EFA Trading" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>EFA Trading</h2>
+          <p>EFA Trading helps you organize, track, and share your work in 1 unified workspace. Built for teams and solo users who want clarity and speed.</p>
+          <span class="domain">efainvestment.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://monarcheffect.love"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/monarcheffect.love_240.jpg" alt="Home" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Home</h2>
+          <p>Welcome to the  Monarch Effect —where small moments create meaningful change. There’s a beautiful idea behind the butterfly effect: a tiny flutter can set something larger in motion, far beyond...</p>
+          <span class="domain">monarcheffect.love</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://www.howtointerviewanyone.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/www.howtointerviewanyone.com_240.jpg" alt="How To Interview Anyone" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>How To Interview Anyone</h2>
+          <p></p>
+          <span class="domain">howtointerviewanyone.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://www.mariposasblc.org"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/www.mariposasblc.org.jpg" alt="Mariposas BLC" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Mariposas BLC</h2>
+          <p>Welcome to Mariposas Bilingual Learning Center! 
+Thank you for your interest in Mariposas BLC. As parents ourselves we know how hard it is to find the right childcare and early childhood education for our precious children while we go to work. Families who enroll their children in Mariposas can</p>
+          <span class="domain">mariposasblc.org</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://guetteurapp.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/guetteurapp.com_240.jpg" alt="Guetteur · Le bloqueur chrétien anti-porno, quasi impossible à contourner" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Guetteur · Le bloqueur chrétien anti-porno, quasi impossible à contourner</h2>
+          <p>Combats le porno par la foi. Guetteur bloque la pornographie sur iPhone et Android, verrouille sa désinstallation et remplace chaque tentation par la Parole. Avec ou sans partenaire.</p>
+          <span class="domain">guetteurapp.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://atelierventus.uk"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/atelierventus.uk.jpg" alt="Luxury Silk Scarves UK | 100% Mulberry Silk | Atelier Vento" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Luxury Silk Scarves UK | 100% Mulberry Silk | Atelier Vento</h2>
+          <p>Luxury silk scarves in 100% Mulberry silk. Limited editions by Atelier Vento, designed for colour, balance, and wear.</p>
+          <span class="domain">atelierventus.uk</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://www.heroresin.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/www.heroresin.com.jpg" alt="3D Printing Resin Made in the USA | 3D Resin Solutions." loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>3D Printing Resin Made in the USA | 3D Resin Solutions.</h2>
+          <p>3D Resin Solutions makes engineered 3D printing resin in the USA for industrial parts, custom formulations and tabletop minis, with free Standard shipping in the lower 48 on orders of $44 and up.</p>
+          <span class="domain">heroresin.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://mieum.mumuworks.app"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/mieum.mumuworks.app.jpg" alt="미음-한글놀이" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>미음-한글놀이</h2>
+          <p>아이가 한글에 관심을 갖게 하고 싶을 때. 일상 속 사물로 아이와 한글을 시작해요. 보호자가 단어를 말해 주고, 아이가 글자를 칠하고 사진으로 남기는 앱입니다.</p>
+          <span class="domain">mieum.mumuworks.app</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://karlstorz-service.at"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/karlstorz-service.at_240.jpg" alt="Willkommen in der Welt der Endoskopie | KARL STORZ Endoskope | Österreich" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Willkommen in der Welt der Endoskopie | KARL STORZ Endoskope | Österreich</h2>
+          <p>Willkommen in der Welt der Endoskopie - Entdecken Sie die innovativen medizinischen Lösungen von KARL STORZ.  | KARL STORZ | Österreich</p>
+          <span class="domain">karlstorz-service.at</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://tbin.cc"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/tbin.cc.jpg" alt="Fishbone" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Fishbone</h2>
+          <p>A fishbone - fast, and (somewhat) simple.</p>
+          <span class="domain">tbin.cc</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://esimbank.net"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/esimbank.net_240.jpg" alt="eSiM Bank｜日本・韓国・タイ・ベトナムeSIM比較 — 最安値をひと目でチェック" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>eSiM Bank｜日本・韓国・タイ・ベトナムeSIM比較 — 最安値をひと目でチェック</h2>
+          <p>日本・韓国・タイ・ベトナムのeSIM料金を一括比較。KT・SK・LG U+の韓国現地キャリア、日本向けeSIM、タイAIS公式、ベトナム専門GIGAGO、日本語対応リセラー、グローバルeSIMまで最安値をひと目で。国・地域、利用日数、電話番号付き／データ専用で絞り込み。</p>
+          <span class="domain">esimbank.net</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://northgrainmillwork.ca"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/northgrainmillwork.ca_240.jpg" alt="North Grain Millwork | Custom Cabinetry | Collingwood, ON, Canada" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>North Grain Millwork | Custom Cabinetry | Collingwood, ON, Canada</h2>
+          <p>North Grain Millwork specializes in custom kitchen cabinetry and millwork in the South Georgian Bay area.</p>
+          <span class="domain">northgrainmillwork.ca</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://coachmj.co"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/coachmj.co_240.jpg" alt="90 Day Body Transformation Program | Online Fitness Coach MJ" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>90 Day Body Transformation Program | Online Fitness Coach MJ</h2>
+          <p>Transform your body in 90 days with online fitness coaching from Coach MJ. Custom workouts, personalized nutrition, macro targets and weekly check-ins. Start any time.</p>
+          <span class="domain">coachmj.co</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://emagrecimentosemsacrificio.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/emagrecimentosemsacrificio.com_240.jpg" alt="Emagrecimento Sem Sacrifícios - Dicas e Receitas para Emagrecer" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Emagrecimento Sem Sacrifícios - Dicas e Receitas para Emagrecer</h2>
+          <p>Descubra o método que já ajudou +50.000 mulheres a emagrecerem de forma saudável e sustentável, sem dietas radicais. Receitas práticas e dicas para o dia a dia.</p>
+          <span class="domain">emagrecimentosemsacrificio.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://accessmcr.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/accessmcr.com.jpg" alt="Access MCR" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Access MCR</h2>
+          <p>Access MCR - Manchester&#x27;s Landing Programme for High-Potential Irish Companies</p>
+          <span class="domain">accessmcr.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://gopay303official.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/gopay303official.com_240.jpg" alt="Gopay303 Tempat Bermain Game Online Terbaik Yang Paling Seru" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Gopay303 Tempat Bermain Game Online Terbaik Yang Paling Seru</h2>
+          <p>Gopay303 pusat game online terbaik yang bisa bikin hari-harimu jadi makin asik. Langsung aja mampir ke Gopay303 dan main bareng bersama komunitas seru!</p>
+          <span class="domain">gopay303official.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://nygroupmedical.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/nygroupmedical.com_240.jpg" alt="Get Instant Insurance Quotes - Auto, Home &amp; Health Insurance" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Get Instant Insurance Quotes - Auto, Home &amp; Health Insurance</h2>
+          <p>Connect with licensed insurance agents instantly. Get personalized quotes for auto, home, and health insurance. Save up to 40% on your premiums. Call now!</p>
+          <span class="domain">nygroupmedical.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+
+    <article class="site-card">
+      <a class="site-link"
+         href="https://www.eudemonia-space.com"
+         target="_blank"
+         rel="noopener noreferrer">
+
+        <div class="preview">
+          <img class="thumb" src="https://img.deople.ai/www.eudemonia-space.com.jpg" alt="Medical Weight Loss &amp; Longevity SLC" loading="lazy" decoding="async" onerror="this.style.display='none'">
+        </div>
+
+        <div class="card-body">
+          <h2>Medical Weight Loss &amp; Longevity SLC</h2>
+          <p>Integrative medical weight loss, hormone balancing (BHRT), and functional psychiatry in Sugarhouse. Led by Elizabeth Hanna, NP, expert in GLP-1 medications and medical weight loss specializing in reactive hypoglycemia, PCOS, EDS, chronic fatigue, mental health, and longevity for women in Salt Lake City. Start your journey to human flourishing today.</p>
+          <span class="domain">eudemonia-space.com</span>
+        </div>
+
+      </a>
+    </article>
+    
+    </section>
+
+    <nav class="pagination" aria-label="Pagination">
+        <a href="/page/623/" rel="prev">← Previous</a>
+        <a href="/page/1/">1</a><span>…</span><a href="/page/622/">622</a><a href="/page/623/">623</a><a class="current" aria-current="page" href="/page/624/">624</a>
+        
+    </nav>
+
+</main>
+
+<footer>
+    <div class="wrap">
+        © 2026
+        Deople · Discover something useful.
+    </div>
+</footer>
+
+<script>
+
+const search = document.getElementById('search');
+
+search.addEventListener('input', () => {
+
+    const q = search.value.toLowerCase().trim();
+
+    document.querySelectorAll('.site-card').forEach(card => {
+
+        card.hidden = !card.innerText.toLowerCase().includes(q);
+
+    });
+
+});
+
+</script>
+
+</body>
+</html>
