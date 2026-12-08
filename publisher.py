@@ -271,7 +271,9 @@ def apply_incremental_updates(websites, previous_watermark, run_started_at):
             "manifest.json 中的 sync_watermark 格式无效；请删除旧 manifest 后执行一次完整初始化。"
         )
 
-    cutoff = iso_utc(previous_dt - timedelta(seconds=LOOKBACK_SECONDS))
+    cutoff = int(
+    (previous_dt - timedelta(seconds=LOOKBACK_SECONDS)).timestamp()
+)
     cursor_updated_at = None
     cursor_domain = None
     changed_count = 0
