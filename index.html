@@ -1,0 +1,727 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BTC/USDT Trading Terminal</title>
+
+<script src="https://unpkg.com/lightweight-charts/dist/lightweight-charts.standalone.production.js"></script>
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    background: #0b0e11;
+    color: #eaecef;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+}
+
+.header {
+    height: 58px;
+    padding: 0 22px;
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    border-bottom: 1px solid #202630;
+    background: #12161c;
+}
+
+.symbol { font-size: 18px; font-weight: bold; }
+
+.price {
+    font-size: 21px;
+    font-weight: bold;
+    color: #00c087;
+}
+
+.header-info {
+    color: #848e9c;
+    font-size: 12px;
+}
+
+.status {
+    margin-left: auto;
+    color: #00c087;
+}
+
+.main {
+    padding: 15px;
+    max-width: 1600px;
+    margin: auto;
+}
+
+.panel {
+    background: #12161c;
+    border: 1px solid #202630;
+    border-radius: 5px;
+    margin-bottom: 14px;
+}
+
+.panel-title {
+    height: 42px;
+    display: flex;
+    align-items: center;
+    padding: 0 14px;
+    border-bottom: 1px solid #202630;
+    font-weight: bold;
+}
+
+.chart-toolbar {
+    display: flex;
+    gap: 15px;
+    margin-left: 25px;
+    color: #848e9c;
+    font-weight: normal;
+}
+
+.chart-toolbar span { cursor: pointer; }
+.chart-toolbar .active { color: #f0b90b; }
+
+#chart {
+    height: 440px;
+    width: 100%;
+}
+
+.orderbooks {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+}
+
+.book { min-width: 0; }
+
+.book-heading {
+    height: 42px;
+    padding: 0 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #202630;
+    font-weight: bold;
+}
+
+.buy-color { color: #00c087; }
+.sell-color { color: #f6465d; }
+
+.book-scroll {
+    padding: 5px 8px 10px;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    white-space: nowrap;
+}
+
+th {
+    color: #848e9c;
+    font-weight: normal;
+    text-align: right;
+    padding: 8px 5px;
+    font-size: 11px;
+}
+
+td {
+    text-align: right;
+    padding: 6px 5px;
+    font-size: 12px;
+    font-variant-numeric: tabular-nums;
+}
+
+th:first-child,
+td:first-child {
+    text-align: left;
+}
+
+.book-scroll tbody tr {
+    transition: background-color 0.007s linear;
+}
+
+.book-scroll tbody tr.buy-row {
+    background-color: rgba(0,192,135,var(--intensity,0.08));
+    box-shadow: inset 3px 0 rgba(0,192,135,0.55);
+}
+
+.book-scroll tbody tr.sell-row {
+    background-color: rgba(246,70,93,var(--intensity,0.08));
+    box-shadow: inset 3px 0 rgba(246,70,93,0.55);
+}
+
+.book-price-buy { color: #00c087; }
+.book-price-sell { color: #f6465d; }
+
+.history-table {
+    padding: 5px 12px 12px;
+    overflow-x: auto;
+}
+
+.history-table tbody tr.history-buy {
+    background: rgba(0,192,135,0.13);
+    box-shadow: inset 3px 0 rgba(0,192,135,0.65);
+}
+
+.history-table tbody tr.history-sell {
+    background: rgba(246,70,93,0.13);
+    box-shadow: inset 3px 0 rgba(246,70,93,0.65);
+}
+
+.history-buy .side { color: #00c087; }
+.history-sell .side { color: #f6465d; }
+
+.footer {
+    padding: 10px 14px;
+    color: #707a88;
+    font-size: 11px;
+    border-top: 1px solid #202630;
+}
+
+@media (max-width: 750px) {
+    .header {
+        padding: 0 10px;
+        gap: 10px;
+    }
+
+    .header-info { display: none; }
+
+    .main { padding: 8px; }
+
+    #chart { height: 330px; }
+
+    .orderbooks { grid-template-columns: 1fr; }
+
+    .book-scroll {
+        padding-left: 5px;
+        padding-right: 5px;
+    }
+
+    td {
+        padding: 7px 3px;
+        font-size: 11px;
+    }
+
+    th {
+        padding: 7px 3px;
+        font-size: 10px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+    <div class="symbol">BTC/USDT</div>
+    <div class="price" id="mainPrice">加载中...</div>
+
+    <div class="header-info">
+        <div>价格偏离</div>
+        <div id="deviation">0.000%</div>
+    </div>
+
+    <div class="header-info">
+        <div>真实价格更新时间</div>
+        <div id="lastUpdate">等待连接</div>
+    </div>
+
+    <div class="status" id="connectionStatus">● 连接中</div>
+</div>
+
+<div class="main">
+
+    <div class="panel">
+        <div class="panel-title">
+            BTC/USDT K线图
+            <div class="chart-toolbar">
+                <span class="active">1m</span>
+                <span>5m</span>
+                <span>15m</span>
+                <span>1h</span>
+            </div>
+        </div>
+
+        <div id="chart"></div>
+    </div>
+
+    <div class="orderbooks">
+
+        <div class="panel book">
+            <div class="book-heading">
+                <span class="buy-color">BUY 买单</span>
+                <span style="color:#848e9c;font-weight:normal">订单簿</span>
+            </div>
+
+            <div class="book-scroll">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>价格 (USDT)</th>
+                            <th>数量 (BTC)</th>
+                            <th>累计数量</th>
+                            <th>金额 (USDT)</th>
+                            <th>订单数</th>
+                        </tr>
+                    </thead>
+                    <tbody id="buyBook"></tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="panel book">
+            <div class="book-heading">
+                <span class="sell-color">SELL 卖单</span>
+                <span style="color:#848e9c;font-weight:normal">订单簿</span>
+            </div>
+
+            <div class="book-scroll">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>价格 (USDT)</th>
+                            <th>数量 (BTC)</th>
+                            <th>累计数量</th>
+                            <th>金额 (USDT)</th>
+                            <th>订单数</th>
+                        </tr>
+                    </thead>
+                    <tbody id="sellBook"></tbody>
+                </table>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="panel">
+        <div class="panel-title">成交历史</div>
+
+        <div class="history-table">
+            <table>
+                <thead>
+                    <tr>
+                        <th>时间</th>
+                        <th>方向</th>
+                        <th>价格 (USDT)</th>
+                        <th>数量 (BTC)</th>
+                        <th>金额 (USDT)</th>
+                    </tr>
+                </thead>
+                <tbody id="history"></tbody>
+            </table>
+        </div>
+    </div>
+
+</div>
+
+<script>
+const $ = id => document.getElementById(id);
+
+function random(min, max) {
+    return Math.random() * (max - min) + min;
+}
+
+function money(value) {
+    return Number(value).toLocaleString("en-US", {
+        minimumFractionDigits: 2,
+        maximumFractionDigits: 2
+    });
+}
+
+function quantity(value) {
+    return Number(value).toFixed(5);
+}
+
+function getTime() {
+    return new Date().toLocaleTimeString("zh-CN", {
+        hour12: false
+    });
+}
+
+let realPrice = 0;
+let currentPrice = 0;
+let chart;
+let candleSeries;
+let lastCandle = null;
+
+const chartElement = $("chart");
+
+chart = LightweightCharts.createChart(chartElement, {
+    layout: {
+        background: {
+            type: "solid",
+            color: "#12161c"
+        },
+        textColor: "#848e9c"
+    },
+    grid: {
+        vertLines: { color: "#202630" },
+        horzLines: { color: "#202630" }
+    },
+    rightPriceScale: {
+        borderColor: "#303945"
+    },
+    timeScale: {
+        borderColor: "#303945",
+        timeVisible: true,
+        secondsVisible: false
+    },
+    crosshair: {
+        mode: LightweightCharts.CrosshairMode.Normal
+    },
+    width: chartElement.clientWidth,
+    height: chartElement.clientHeight
+});
+
+candleSeries = chart.addSeries(
+    LightweightCharts.CandlestickSeries,
+    {
+        upColor: "#00c087",
+        downColor: "#f6465d",
+        borderUpColor: "#00c087",
+        borderDownColor: "#f6465d",
+        wickUpColor: "#00c087",
+        wickDownColor: "#f6465d"
+    }
+);
+
+window.addEventListener("resize", () => {
+    chart.applyOptions({
+        width: chartElement.clientWidth,
+        height: chartElement.clientHeight
+    });
+});
+
+
+// 获取 Binance 真实 BTC 价格
+async function fetchRealPrice() {
+    const urls = [
+        "https://data-api.binance.vision/api/v3/ticker/price?symbol=BTCUSDT",
+        "https://api.binance.com/api/v3/ticker/price?symbol=BTCUSDT"
+    ];
+
+    for (const url of urls) {
+        try {
+            const response = await fetch(url, {
+                cache: "no-store"
+            });
+
+            if (!response.ok) {
+                throw new Error("HTTP " + response.status);
+            }
+
+            const data = await response.json();
+            const price = Number(data.price);
+
+            if (!Number.isFinite(price) || price <= 0) {
+                throw new Error("价格数据无效");
+            }
+
+            realPrice = price;
+
+            if (currentPrice === 0) {
+                currentPrice = realPrice;
+            }
+
+            $("lastUpdate").textContent = getTime();
+            $("connectionStatus").textContent = "● 已连接 Binance";
+            $("connectionStatus").style.color = "#00c087";
+
+            updatePriceDisplay();
+
+            return true;
+
+        } catch (error) {
+            console.warn("价格接口失败:", url, error);
+        }
+    }
+
+    $("connectionStatus").textContent = "● 连接失败";
+    $("connectionStatus").style.color = "#f6465d";
+
+    return false;
+}
+
+
+// 获取 Binance 真实 1 分钟 K 线
+async function loadRealCandles() {
+    const urls = [
+        "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&interval=1m&limit=100",
+        "https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1m&limit=100"
+    ];
+
+    for (const url of urls) {
+        try {
+            const response = await fetch(url, {
+                cache: "no-store"
+            });
+
+            if (!response.ok) {
+                throw new Error("HTTP " + response.status);
+            }
+
+            const data = await response.json();
+
+            if (!Array.isArray(data) || data.length === 0) {
+                throw new Error("K线数据为空");
+            }
+
+            const candles = data.map(item => ({
+                time: Math.floor(Number(item[0]) / 1000),
+                open: Number(item[1]),
+                high: Number(item[2]),
+                low: Number(item[3]),
+                close: Number(item[4])
+            }));
+
+            candleSeries.setData(candles);
+
+            lastCandle = {
+                ...candles[candles.length - 1]
+            };
+
+            currentPrice = realPrice || lastCandle.close;
+
+            lastCandle.close = currentPrice;
+            lastCandle.high = Math.max(lastCandle.high, currentPrice);
+            lastCandle.low = Math.min(lastCandle.low, currentPrice);
+
+            candleSeries.update(lastCandle);
+            chart.timeScale().fitContent();
+
+            return true;
+
+        } catch (error) {
+            console.warn("K线接口失败:", url, error);
+        }
+    }
+
+    $("connectionStatus").textContent = "● K线加载失败";
+    $("connectionStatus").style.color = "#f6465d";
+
+    return false;
+}
+
+
+// 显示当前价格
+function updatePriceDisplay() {
+    if (!currentPrice) return;
+
+    $("mainPrice").textContent = money(currentPrice);
+
+    if (realPrice > 0) {
+        const deviation =
+            ((currentPrice - realPrice) / realPrice) * 100;
+
+        $("deviation").textContent =
+            (deviation >= 0 ? "+" : "") +
+            deviation.toFixed(3) + "%";
+
+        $("deviation").style.color =
+            deviation >= 0 ? "#00c087" : "#f6465d";
+    }
+
+    $("mainPrice").style.color =
+        currentPrice >= realPrice ? "#00c087" : "#f6465d";
+}
+
+
+// 每秒更新价格和 K 线
+function updateCandle() {
+    if (!realPrice || !lastCandle) return;
+
+    const maxDeviation = realPrice * 0.001;
+
+    const movement = random(
+        -realPrice * 0.000015,
+        realPrice * 0.000015
+    );
+
+    currentPrice += movement;
+
+    currentPrice = Math.max(
+        realPrice - maxDeviation,
+        Math.min(realPrice + maxDeviation, currentPrice)
+    );
+
+    const currentMinute = Math.floor(Date.now() / 60000) * 60;
+
+    if (currentMinute > lastCandle.time) {
+        lastCandle = {
+            time: currentMinute,
+            open: currentPrice,
+            high: currentPrice,
+            low: currentPrice,
+            close: currentPrice
+        };
+    } else {
+        lastCandle = {
+            ...lastCandle,
+            high: Math.max(lastCandle.high, currentPrice),
+            low: Math.min(lastCandle.low, currentPrice),
+            close: currentPrice
+        };
+    }
+
+    candleSeries.update(lastCandle);
+    updatePriceDisplay();
+}
+
+
+// 订单簿
+function renderBook() {
+    if (!currentPrice) return;
+
+    let buyHTML = "";
+    let sellHTML = "";
+
+    let buyCumulative = 0;
+    let sellCumulative = 0;
+
+    const buyRows = [];
+    const sellRows = [];
+
+    for (let i = 0; i < 19; i++) {
+        const buyPrice =
+            currentPrice - (i + 1) * random(0.3, 1.2);
+
+        const sellPrice =
+            currentPrice + (i + 1) * random(0.3, 1.2);
+
+        const buyQty = random(0.005, 0.08);
+        const sellQty = random(0.005, 0.08);
+
+        buyCumulative += buyQty;
+        sellCumulative += sellQty;
+
+        buyRows.push({
+            price: buyPrice,
+            qty: buyQty,
+            cumulative: buyCumulative,
+            amount: buyPrice * buyQty,
+            count: Math.floor(random(1, 13))
+        });
+
+        sellRows.push({
+            price: sellPrice,
+            qty: sellQty,
+            cumulative: sellCumulative,
+            amount: sellPrice * sellQty,
+            count: Math.floor(random(1, 13))
+        });
+    }
+
+    const maxBuy = Math.max(...buyRows.map(x => x.amount));
+    const maxSell = Math.max(...sellRows.map(x => x.amount));
+
+    buyRows.forEach(row => {
+        const intensity = 0.06 + (row.amount / maxBuy) * 0.22;
+
+        buyHTML += `
+            <tr class="buy-row" style="--intensity:${intensity}">
+                <td class="book-price-buy">${money(row.price)}</td>
+                <td>${quantity(row.qty)}</td>
+                <td>${quantity(row.cumulative)}</td>
+                <td>${money(row.amount)}</td>
+                <td>${row.count}</td>
+            </tr>
+        `;
+    });
+
+    sellRows.forEach(row => {
+        const intensity = 0.06 + (row.amount / maxSell) * 0.22;
+
+        sellHTML += `
+            <tr class="sell-row" style="--intensity:${intensity}">
+                <td class="book-price-sell">${money(row.price)}</td>
+                <td>${quantity(row.qty)}</td>
+                <td>${quantity(row.cumulative)}</td>
+                <td>${money(row.amount)}</td>
+                <td>${row.count}</td>
+            </tr>
+        `;
+    });
+
+    $("buyBook").innerHTML = buyHTML;
+    $("sellBook").innerHTML = sellHTML;
+}
+
+
+// 成交历史
+function addHistory() {
+    if (!currentPrice) return;
+
+    const side = Math.random() > 0.5 ? "BUY" : "SELL";
+
+    const price = currentPrice + random(
+        -realPrice * 0.00015,
+        realPrice * 0.00015
+    );
+
+    const qty = random(0.001, 0.2);
+    const amount = price * qty;
+
+    const row = document.createElement("tr");
+
+    row.className =
+        side === "BUY" ? "history-buy" : "history-sell";
+
+    row.innerHTML = `
+        <td>${getTime()}</td>
+        <td class="side">${side}</td>
+        <td>${money(price)}</td>
+        <td>${quantity(qty)}</td>
+        <td>${money(amount)}</td>
+    `;
+
+    const history = $("history");
+
+    history.prepend(row);
+
+    while (history.children.length > 50) {
+        history.removeChild(history.lastChild);
+    }
+}
+
+
+// 启动
+async function start() {
+    await fetchRealPrice();
+
+    const loaded = await loadRealCandles();
+
+    if (!loaded) {
+        $("connectionStatus").textContent = "● K线数据不可用";
+        $("connectionStatus").style.color = "#f6465d";
+    }
+
+    updatePriceDisplay();
+    renderBook();
+
+    // K线每秒更新
+    setInterval(updateCandle, 1000);
+
+    // 订单簿每20毫秒更新
+    setInterval(renderBook, 1);
+
+    // 成交历史每1.2秒更新
+    setInterval(addHistory, 1);
+
+    // 真实价格每5分钟更新
+    setInterval(fetchRealPrice, 5 * 60 * 1000);
+}
+
+start();
+
+</script>
+
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WP7MJTQ6"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+
+</body>
+</html>
