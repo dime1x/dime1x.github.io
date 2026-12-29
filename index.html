@@ -1,6 +1,6 @@
 
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -215,26 +215,26 @@ td:first-child {
 
 <div class="header">
     <div class="symbol">BTC/USDT</div>
-    <div class="price" id="mainPrice">加载中...</div>
+    <div class="price" id="mainPrice">Loading...</div>
 
     <div class="header-info">
-        <div>价格偏离</div>
+        <div>Price Deviation</div>
         <div id="deviation">0.000%</div>
     </div>
 
     <div class="header-info">
-        <div>真实价格更新时间</div>
-        <div id="lastUpdate">等待连接</div>
+        <div>Last Real Price Update</div>
+        <div id="lastUpdate">Waiting for connection</div>
     </div>
 
-    <div class="status" id="connectionStatus">● 连接中</div>
+    <div class="status" id="connectionStatus">● Connecting</div>
 </div>
 
 <div class="main">
 
     <div class="panel">
         <div class="panel-title">
-            BTC/USDT K线图
+            BTC/USDT Chart
             <div class="chart-toolbar">
                 <span class="active">1m</span>
                 <span>5m</span>
@@ -250,19 +250,19 @@ td:first-child {
 
         <div class="panel book">
             <div class="book-heading">
-                <span class="buy-color">BUY 买单</span>
-                <span style="color:#848e9c;font-weight:normal">订单簿</span>
+                <span class="buy-color">BUY Orders</span>
+                <span style="color:#848e9c;font-weight:normal">Order Book</span>
             </div>
 
             <div class="book-scroll">
                 <table>
                     <thead>
                         <tr>
-                            <th>价格 (USDT)</th>
-                            <th>数量 (BTC)</th>
-                            <th>累计数量</th>
-                            <th>金额 (USDT)</th>
-                            <th>订单数</th>
+                            <th>Price (USDT)</th>
+                            <th>Amount (BTC)</th>
+                            <th>Total (BTC)</th>
+                            <th>Total (USDT)</th>
+                            <th>Orders</th>
                         </tr>
                     </thead>
                     <tbody id="buyBook"></tbody>
@@ -272,19 +272,19 @@ td:first-child {
 
         <div class="panel book">
             <div class="book-heading">
-                <span class="sell-color">SELL 卖单</span>
-                <span style="color:#848e9c;font-weight:normal">订单簿</span>
+                <span class="sell-color">SELL Orders</span>
+                <span style="color:#848e9c;font-weight:normal">Order Book</span>
             </div>
 
             <div class="book-scroll">
                 <table>
                     <thead>
                         <tr>
-                            <th>价格 (USDT)</th>
-                            <th>数量 (BTC)</th>
-                            <th>累计数量</th>
-                            <th>金额 (USDT)</th>
-                            <th>订单数</th>
+                            <th>Price (USDT)</th>
+                            <th>Amount (BTC)</th>
+                            <th>Total (BTC)</th>
+                            <th>Total (USDT)</th>
+                            <th>Orders</th>
                         </tr>
                     </thead>
                     <tbody id="sellBook"></tbody>
@@ -295,17 +295,17 @@ td:first-child {
     </div>
 
     <div class="panel">
-        <div class="panel-title">成交历史</div>
+        <div class="panel-title">Trade History</div>
 
         <div class="history-table">
             <table>
                 <thead>
                     <tr>
-                        <th>时间</th>
-                        <th>方向</th>
-                        <th>价格 (USDT)</th>
-                        <th>数量 (BTC)</th>
-                        <th>金额 (USDT)</th>
+                        <th>Time</th>
+                        <th>Side</th>
+                        <th>Price (USDT)</th>
+                        <th>Amount (BTC)</th>
+                        <th>Total (USDT)</th>
                     </tr>
                 </thead>
                 <tbody id="history"></tbody>
@@ -334,7 +334,7 @@ function quantity(value) {
 }
 
 function getTime() {
-    return new Date().toLocaleTimeString("zh-CN", {
+    return new Date().toLocaleTimeString("en-US", {
         hour12: false
     });
 }
@@ -394,7 +394,7 @@ window.addEventListener("resize", () => {
 });
 
 
-// 获取 Binance 真实 BTC 价格
+// Fetch the real BTC price from Binance
 async function fetchRealPrice() {
     const urls = [
         "https://data-api.binance.vision/api/v3/ticker/price?symbol=BTCUSDT",
@@ -415,7 +415,7 @@ async function fetchRealPrice() {
             const price = Number(data.price);
 
             if (!Number.isFinite(price) || price <= 0) {
-                throw new Error("价格数据无效");
+                throw new Error("Invalid price data");
             }
 
             realPrice = price;
@@ -425,7 +425,7 @@ async function fetchRealPrice() {
             }
 
             $("lastUpdate").textContent = getTime();
-            $("connectionStatus").textContent = "● 已连接 Binance";
+            $("connectionStatus").textContent = "● Connected to Binance";
             $("connectionStatus").style.color = "#00c087";
 
             updatePriceDisplay();
@@ -433,18 +433,18 @@ async function fetchRealPrice() {
             return true;
 
         } catch (error) {
-            console.warn("价格接口失败:", url, error);
+            console.warn("Price API request failed:", url, error);
         }
     }
 
-    $("connectionStatus").textContent = "● 连接失败";
+    $("connectionStatus").textContent = "● Connection Failed";
     $("connectionStatus").style.color = "#f6465d";
 
     return false;
 }
 
 
-// 获取 Binance 真实 1 分钟 K 线
+// Fetch real 1-minute Binance candlesticks
 async function loadRealCandles() {
     const urls = [
         "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&interval=1m&limit=100",
@@ -464,7 +464,7 @@ async function loadRealCandles() {
             const data = await response.json();
 
             if (!Array.isArray(data) || data.length === 0) {
-                throw new Error("K线数据为空");
+                throw new Error("Candlestick data is empty");
             }
 
             const candles = data.map(item => ({
@@ -493,18 +493,18 @@ async function loadRealCandles() {
             return true;
 
         } catch (error) {
-            console.warn("K线接口失败:", url, error);
+            console.warn("Candlestick API request failed:", url, error);
         }
     }
 
-    $("connectionStatus").textContent = "● K线加载失败";
+    $("connectionStatus").textContent = "● Failed to Load Candlesticks";
     $("connectionStatus").style.color = "#f6465d";
 
     return false;
 }
 
 
-// 显示当前价格
+// Display the current price
 function updatePriceDisplay() {
     if (!currentPrice) return;
 
@@ -527,7 +527,7 @@ function updatePriceDisplay() {
 }
 
 
-// 每秒更新价格和 K 线
+// Update the price and candlestick every second
 function updateCandle() {
     if (!realPrice || !lastCandle) return;
 
@@ -569,7 +569,7 @@ function updateCandle() {
 }
 
 
-// 订单簿
+// Order Book
 function renderBook() {
     if (!currentPrice) return;
 
@@ -648,7 +648,7 @@ function renderBook() {
 }
 
 
-// 成交历史
+// Trade History
 function addHistory() {
     if (!currentPrice) return;
 
@@ -685,30 +685,30 @@ function addHistory() {
 }
 
 
-// 启动
+// Start
 async function start() {
     await fetchRealPrice();
 
     const loaded = await loadRealCandles();
 
     if (!loaded) {
-        $("connectionStatus").textContent = "● K线数据不可用";
+        $("connectionStatus").textContent = "● Candlestick Data Unavailable";
         $("connectionStatus").style.color = "#f6465d";
     }
 
     updatePriceDisplay();
     renderBook();
 
-    // K线每秒更新
+    // Update the candlestick every second
     setInterval(updateCandle, 1000);
 
-    // 订单簿每20毫秒更新
+    // Order Book每20毫秒更新
     setInterval(renderBook, 1);
 
-    // 成交历史每1.2秒更新
+    // Trade History每1.2秒更新
     setInterval(addHistory, 1);
 
-    // 真实价格每5分钟更新
+    // Update the real price every 5 minutes
     setInterval(fetchRealPrice, 5 * 60 * 1000);
 }
 
