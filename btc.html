@@ -1,0 +1,704 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BTC/USDT Trading Terminal</title>
+
+<script src="https://unpkg.com/lightweight-charts/dist/lightweight-charts.standalone.production.js"></script>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #0b0e11;
+  color: #eaecef;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  height: 58px;
+  background: #151a21;
+  border-bottom: 1px solid #252a33;
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  gap: 25px;
+}
+
+.logo {
+  color: #f0b90b;
+  font-size: 21px;
+  font-weight: bold;
+}
+
+.symbol {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.header-price {
+  color: #00c087;
+  font-size: 19px;
+  font-weight: bold;
+}
+
+.header-change {
+  color: #00c087;
+  font-size: 13px;
+}
+
+main {
+  padding: 12px;
+}
+
+.panel {
+  background: #151a21;
+  border: 1px solid #252a33;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.panel-title {
+  padding: 13px 15px;
+  border-bottom: 1px solid #252a33;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.chart-panel {
+  margin-bottom: 12px;
+}
+
+.chart-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  padding: 12px 15px;
+  font-size: 12px;
+  color: #848e9c;
+}
+
+.chart-info strong {
+  color: #eaecef;
+  margin-left: 5px;
+}
+
+#chart {
+  width: 100%;
+  height: 440px;
+}
+
+/* 买卖订单簿 */
+
+.book-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  padding: 10px;
+}
+
+.book-heading {
+  text-align: center;
+  font-weight: bold;
+  padding: 12px;
+  font-size: 14px;
+  border-bottom: 1px solid #252a33;
+  margin-bottom: 5px;
+}
+
+.book-scroll {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.book-scroll table {
+  width: 100%;
+  min-width: 580px;
+  border-collapse: collapse;
+}
+
+.book-scroll th,
+.book-scroll td {
+  padding: 10px 7px;
+  text-align: right;
+  white-space: nowrap;
+  font-size: 12px;
+}
+
+.book-scroll th {
+  color: #848e9c;
+  font-weight: normal;
+  font-size: 11px;
+}
+
+.book-scroll th:first-child,
+.book-scroll td:first-child {
+  text-align: left;
+}
+
+/* 订单行动态背景 */
+
+.book-scroll tbody tr {
+  transition:
+    background-color 0.7s ease,
+    box-shadow 0.7s ease;
+}
+
+.book-scroll tbody tr.buy-row {
+  background-color: rgba(0, 192, 135, var(--intensity, 0.08));
+  box-shadow: inset 3px 0 rgba(0, 192, 135, var(--intensity, 0.08));
+}
+
+.book-scroll tbody tr.sell-row {
+  background-color: rgba(246, 70, 93, var(--intensity, 0.08));
+  box-shadow: inset 3px 0 rgba(246, 70, 93, var(--intensity, 0.08));
+}
+
+.book-scroll tbody tr:hover {
+  filter: brightness(1.5);
+}
+
+.green {
+  color: #00c087;
+}
+
+.red {
+  color: #f6465d;
+}
+
+.mid-price {
+  text-align: center;
+  padding: 14px;
+  font-size: 20px;
+  font-weight: bold;
+  border-top: 1px solid #252a33;
+  border-bottom: 1px solid #252a33;
+  color: #00c087;
+}
+
+/* 成交历史 */
+
+.history-panel {
+  margin-top: 12px;
+}
+
+.history-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.history-table th,
+.history-table td {
+  padding: 12px 15px;
+  text-align: right;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.history-table th {
+  color: #848e9c;
+  font-weight: normal;
+}
+
+.history-table th:first-child,
+.history-table td:first-child {
+  text-align: left;
+}
+
+/* 成交历史动态背景 */
+
+.history-table tbody tr {
+  transition:
+    background-color 0.6s ease,
+    box-shadow 0.6s ease;
+}
+
+.history-table tbody tr.history-buy {
+  background: rgba(0, 192, 135, 0.13);
+  box-shadow: inset 3px 0 rgba(0, 192, 135, 0.65);
+}
+
+.history-table tbody tr.history-sell {
+  background: rgba(246, 70, 93, 0.13);
+  box-shadow: inset 3px 0 rgba(246, 70, 93, 0.65);
+}
+
+.history-table tbody tr:hover {
+  filter: brightness(1.5);
+}
+
+@media (max-width: 850px) {
+  #chart {
+    height: 350px;
+  }
+
+  .book-columns {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  header {
+    padding: 0 10px;
+    gap: 12px;
+  }
+
+  .logo {
+    font-size: 17px;
+  }
+
+  .header-price {
+    font-size: 15px;
+  }
+
+  main {
+    padding: 7px;
+  }
+
+  .book-columns {
+    padding: 5px;
+  }
+
+  #chart {
+    height: 300px;
+  }
+
+  .history-table th,
+  .history-table td {
+    padding: 9px 5px;
+    font-size: 10px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">₿ BTC</div>
+  <div class="symbol">BTC / USDT</div>
+  <div class="header-price" id="headerPrice">67,842.50</div>
+  <div class="header-change" id="headerChange">+2.45%</div>
+</header>
+
+<main>
+
+  <!-- BTC K线图 -->
+  <section class="panel chart-panel">
+
+    <div class="panel-title">BTC/USDT 价格走势</div>
+
+    <div class="chart-info">
+      <span>开盘 <strong id="openPrice">--</strong></span>
+      <span>最高 <strong id="highPrice">--</strong></span>
+      <span>最低 <strong id="lowPrice">--</strong></span>
+      <span>收盘 <strong id="closePrice">--</strong></span>
+    </div>
+
+    <div id="chart"></div>
+
+  </section>
+
+  <!-- 买卖订单簿 -->
+  <section class="panel">
+
+    <div class="panel-title">订单簿 / Order Book</div>
+
+    <div class="book-columns">
+
+      <!-- BUY 买单 -->
+      <div>
+
+        <div class="book-heading green">BUY 买单</div>
+
+        <div class="book-scroll">
+          <table>
+            <thead>
+              <tr>
+                <th>价格(USDT)</th>
+                <th>数量(BTC)</th>
+                <th>累计(BTC)</th>
+                <th>金额(USDT)</th>
+                <th>订单数</th>
+              </tr>
+            </thead>
+
+            <tbody id="bids"></tbody>
+          </table>
+        </div>
+
+      </div>
+
+      <!-- SELL 卖单 -->
+      <div>
+
+        <div class="book-heading red">SELL 卖单</div>
+
+        <div class="book-scroll">
+          <table>
+            <thead>
+              <tr>
+                <th>价格(USDT)</th>
+                <th>数量(BTC)</th>
+                <th>累计(BTC)</th>
+                <th>金额(USDT)</th>
+                <th>订单数</th>
+              </tr>
+            </thead>
+
+            <tbody id="asks"></tbody>
+          </table>
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="mid-price" id="mid">67,842.50</div>
+
+  </section>
+
+  <!-- 成交历史 -->
+  <section class="panel history-panel">
+
+    <div class="panel-title">成交历史 / Trade History</div>
+
+    <div class="book-scroll">
+      <table class="history-table">
+
+        <thead>
+          <tr>
+            <th>时间</th>
+            <th>交易对</th>
+            <th>方向</th>
+            <th>成交价格</th>
+            <th>成交数量</th>
+            <th>成交金额</th>
+          </tr>
+        </thead>
+
+        <tbody id="history"></tbody>
+
+      </table>
+    </div>
+
+  </section>
+
+</main>
+
+<script>
+
+const $ = id => document.getElementById(id);
+
+let currentPrice = 67842.50;
+let previousPrice = currentPrice;
+
+function money(value) {
+  return Number(value).toLocaleString("en-US", {
+    minimumFractionDigits: 2,
+    maximumFractionDigits: 2
+  });
+}
+
+function random(min, max) {
+  return Math.random() * (max - min) + min;
+}
+
+function getTime() {
+  return new Date().toLocaleTimeString("zh-CN", {
+    hour12: false
+  });
+}
+
+// 初始化 K 线图
+
+const chartElement = $("chart");
+
+const chart = LightweightCharts.createChart(chartElement, {
+  width: chartElement.clientWidth,
+  height: 440,
+
+  layout: {
+    background: { color: "#151a21" },
+    textColor: "#848e9c"
+  },
+
+  grid: {
+    vertLines: { color: "#202630" },
+    horzLines: { color: "#202630" }
+  },
+
+  rightPriceScale: {
+    borderColor: "#252a33"
+  },
+
+  timeScale: {
+    borderColor: "#252a33",
+    timeVisible: true,
+    secondsVisible: false
+  },
+
+  crosshair: {
+    mode: 0
+  }
+});
+
+const candleSeries = chart.addSeries(
+  LightweightCharts.CandlestickSeries,
+  {
+    upColor: "#00c087",
+    downColor: "#f6465d",
+    borderUpColor: "#00c087",
+    borderDownColor: "#f6465d",
+    wickUpColor: "#00c087",
+    wickDownColor: "#f6465d"
+  }
+);
+
+// 生成初始模拟 K 线
+
+let candles = [];
+let base = currentPrice;
+let now = Math.floor(Date.now() / 1000);
+
+for (let i = 100; i >= 0; i--) {
+
+  let open = base;
+  let close = open + random(-250, 250);
+
+  let high = Math.max(open, close) + random(10, 100);
+  let low = Math.min(open, close) - random(10, 100);
+
+  candles.push({
+    time: now - i * 60,
+    open,
+    high,
+    low,
+    close
+  });
+
+  base = close;
+}
+
+currentPrice = candles[candles.length - 1].close;
+
+candleSeries.setData(candles);
+
+chart.timeScale().fitContent();
+
+// 自适应宽度
+
+window.addEventListener("resize", () => {
+  chart.applyOptions({
+    width: chartElement.clientWidth
+  });
+});
+
+// 更新 K 线
+
+function updateCandle() {
+
+  let last = candles[candles.length - 1];
+
+  let change = random(-35, 35);
+
+  currentPrice = Math.max(100, last.close + change);
+
+  last.close = currentPrice;
+  last.high = Math.max(last.high, currentPrice);
+  last.low = Math.min(last.low, currentPrice);
+
+  candleSeries.update(last);
+
+  $("openPrice").textContent = money(last.open);
+  $("highPrice").textContent = money(last.high);
+  $("lowPrice").textContent = money(last.low);
+  $("closePrice").textContent = money(last.close);
+
+  $("headerPrice").textContent = money(currentPrice);
+  $("mid").textContent = money(currentPrice);
+
+  let percent =
+    ((currentPrice - previousPrice) / previousPrice) * 100;
+
+  let changeText =
+    (percent >= 0 ? "+" : "") + percent.toFixed(2) + "%";
+
+  $("headerChange").textContent = changeText;
+
+  $("headerChange").style.color =
+    percent >= 0 ? "#00c087" : "#f6465d";
+
+  $("headerPrice").style.color =
+    percent >= 0 ? "#00c087" : "#f6465d";
+
+  $("mid").style.color =
+    percent >= 0 ? "#00c087" : "#f6465d";
+
+  previousPrice = currentPrice;
+
+  // 每分钟生成新 K 线
+
+  let currentTime = Math.floor(Date.now() / 1000);
+
+  if (currentTime - last.time >= 60) {
+
+    let newCandle = {
+      time: last.time + 60,
+      open: currentPrice,
+      high: currentPrice,
+      low: currentPrice,
+      close: currentPrice
+    };
+
+    candles.push(newCandle);
+
+    candleSeries.update(newCandle);
+
+    if (candles.length > 300) {
+      candles.shift();
+      candleSeries.setData(candles);
+    }
+  }
+}
+
+// 订单簿背景颜色强度
+
+function rowIntensity(amount, maxAmount) {
+  return Math.min(0.35, 0.06 + (amount / maxAmount) * 0.29);
+}
+
+// 更新买卖订单簿
+
+function renderBook() {
+
+  let asks = "";
+  let bids = "";
+
+  let askTotal = 0;
+  let bidTotal = 0;
+
+  let askData = [];
+  let bidData = [];
+
+  // 先生成卖单数据
+
+  for (let i = 1; i <= 10; i++) {
+    askData.push({
+      amount: random(0.005, 0.08),
+      price: currentPrice + i * 0.5,
+      orderCount: Math.floor(random(1, 12))
+    });
+  }
+
+  // 先生成买单数据
+
+  for (let i = 1; i <= 10; i++) {
+    bidData.push({
+      amount: random(0.005, 0.08),
+      price: currentPrice - i * 0.5,
+      orderCount: Math.floor(random(1, 12))
+    });
+  }
+
+  let maxAsk = Math.max(...askData.map(x => x.amount));
+  let maxBid = Math.max(...bidData.map(x => x.amount));
+
+  // SELL 卖单
+
+  askData.forEach(item => {
+
+    askTotal += item.amount;
+
+    let value = item.price * item.amount;
+    let intensity = rowIntensity(item.amount, maxAsk);
+
+    asks += `
+      <tr class="sell-row"
+          style="--intensity:${intensity}">
+        <td class="red">${money(item.price)}</td>
+        <td>${item.amount.toFixed(4)}</td>
+        <td>${askTotal.toFixed(4)}</td>
+        <td>${money(value)}</td>
+        <td>${item.orderCount}</td>
+      </tr>
+    `;
+  });
+
+  // BUY 买单
+
+  bidData.forEach(item => {
+
+    bidTotal += item.amount;
+
+    let value = item.price * item.amount;
+    let intensity = rowIntensity(item.amount, maxBid);
+
+    bids += `
+      <tr class="buy-row"
+          style="--intensity:${intensity}">
+        <td class="green">${money(item.price)}</td>
+        <td>${item.amount.toFixed(4)}</td>
+        <td>${bidTotal.toFixed(4)}</td>
+        <td>${money(value)}</td>
+        <td>${item.orderCount}</td>
+      </tr>
+    `;
+  });
+
+  $("asks").innerHTML = asks;
+  $("bids").innerHTML = bids;
+}
+
+// 成交历史
+
+function addHistory() {
+
+  let price = currentPrice + random(-20, 20);
+  let amount = random(0.001, 0.2);
+  let isBuy = Math.random() > 0.5;
+
+  let total = price * amount;
+
+  let row = `
+    <tr class="${isBuy ? "history-buy" : "history-sell"}">
+      <td>${getTime()}</td>
+      <td>BTC/USDT</td>
+      <td class="${isBuy ? "green" : "red"}">
+        ${isBuy ? "BUY 买入" : "SELL 卖出"}
+      </td>
+      <td>${money(price)}</td>
+      <td>${amount.toFixed(4)}</td>
+      <td>${money(total)}</td>
+    </tr>
+  `;
+
+  $("history").insertAdjacentHTML("afterbegin", row);
+
+  while ($("history").children.length > 50) {
+    $("history").lastElementChild.remove();
+  }
+}
+
+// 初始化
+
+renderBook();
+
+// 每秒更新 K 线
+setInterval(updateCandle, 1000);
+
+// 每两秒更新订单簿背景和数据
+setInterval(renderBook, 2000);
+
+// 每三秒增加成交历史
+setInterval(addHistory, 3000);
+
+</script>
+
+</body>
+</html>
